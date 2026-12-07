@@ -112,6 +112,32 @@ def date_pass2_variants(img: np.ndarray) -> list[tuple[str, np.ndarray, float]]:
     ]
 
 
+def annotate(images: list[np.ndarray], barcode_polygon: list | None, barcode_index: int | None,
+             barcode_label: str | None, date_bbox: list | None, date_index: int | None,
+             date_label: str | None) -> list[np.ndarray]:
+    """Draw the barcode polygon (green) and the OCR date box (orange) on copies of the images."""
+    out = [img.copy() for img in images]
+    for poly, idx, label, color in (
+        (barcode_polygon, barcode_index, barcode_label, (40, 180, 40)),
+        (date_bbox, date_index, date_label, (0, 140, 255)),
+    ):
+        if not poly or idx is None or idx >= len(out):
+            continue
+        img = out[idx]
+        thickness = max(2, round(max(img.shape[:2]) / 400))
+        pts = np.array(poly, np.int32).reshape(-1, 1, 2)
+        cv2.polylines(img, [pts], isClosed=True, color=color, thickness=thickness)
+        if label:
+            x, y = int(pts[:, 0, 0].min()), int(pts[:, 0, 1].min())
+            scale = max(0.6, max(img.shape[:2]) / 1400)
+            (tw, th), _ = cv2.getTextSize(label, cv2.FONT_HERSHEY_SIMPLEX, scale, thickness)
+            y_text = y - 8 if y - th - 12 > 0 else y + th + 12
+            cv2.rectangle(img, (x, y_text - th - 6), (x + tw + 6, y_text + 6), color, -1)
+            cv2.putText(img, label, (x + 3, y_text), cv2.FONT_HERSHEY_SIMPLEX, scale, (255, 255, 255),
+                        max(1, thickness - 1), cv2.LINE_AA)
+    return out
+
+
 def downscale_for_vlm(img: np.ndarray, max_side: int = config.VLM_MAX_SIDE) -> np.ndarray:
     return resize_long_side(img, max_side)[0]
 
