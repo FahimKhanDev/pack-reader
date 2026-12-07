@@ -27,6 +27,11 @@ One photo (or front + back) of a packaged product → barcode (zxing-cpp) → Op
 ## Working conventions
 - Tests: `.venv\Scripts\python.exe -m pytest -q` — no network (mock Open Food Facts and the VLM).
 - CLI: `.venv\Scripts\python.exe -m pack_reader inspect photo.jpg --rules rules/factory.yaml --expected 1234567890123 --json`
+- App: `.venv\Scripts\python.exe app.py` (or the `pack-reader-app` entry in `.claude/launch.json`).
+- Datasets: `.venv\Scripts\python.exe -I scripts\download_datasets.py` → `eval/datasets/` (ignored).
+- Eval: `.venv\Scripts\python.exe -I eval\run_eval.py --workers 3 --update-readme`; per-image results
+  are cached in `eval/runs/` (use `--fresh` after changing OCR/parsing code). Part 2 OCR on the
+  full ExpDate test set is slow on CPU (EasyOCR detection is several seconds per image).
 - Small functions, type hints, dataclasses, `logging` (not `print`) in library code.
 - Commit after each working step; never push (the user pushes).
 - Don't stop to ask unless truly blocked; record the choice in `docs/DECISIONS.md`.
