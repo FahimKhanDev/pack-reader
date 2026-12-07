@@ -59,8 +59,17 @@ def _pick(results: Sequence[object]) -> object | None:
     return (retail or valid)[0]
 
 
+def _is_retail(result: object) -> bool:
+    return _format_name(result.format) in config.RETAIL_FORMATS
+
+
 def read_barcode(image: np.ndarray, image_index: int = 0) -> BarcodeResult:
-    """Decode the best barcode in one BGR image."""
+    """Decode the best barcode in one BGR image.
+
+    Stops at the first rung that finds a retail code. A non-retail code (e.g. a QR code with a
+    URL) is only kept as a fallback, so it never ends the search for the product barcode.
+    """
+    fallback: BarcodeResult | None = None
     for name, build in _attempts(image):
         variant, scale = build()
         try:
@@ -71,8 +80,7 @@ def read_barcode(image: np.ndarray, image_index: int = 0) -> BarcodeResult:
         best = _pick(results)
         if best is None:
             continue
-        log.info("Barcode %s (%s) on attempt '%s'", best.text, _format_name(best.format), name)
-        return BarcodeResult(
+        found = BarcodeResult(
             found=True,
             text=best.text,
             format=_format_name(best.format),
@@ -81,6 +89,13 @@ def read_barcode(image: np.ndarray, image_index: int = 0) -> BarcodeResult:
             image_index=image_index,
             candidates=[r.text for r in results if r.text],
         )
+        if _is_retail(best):
+            log.info("Barcode %s (%s) on attempt '%s'", best.text, found.format, name)
+            return found
+        fallback = fallback or found
+    if fallback:
+        log.info("Only a non-retail code found: %s (%s)", fallback.text, fallback.format)
+        return fallback
     return BarcodeResult(found=False)
 
 

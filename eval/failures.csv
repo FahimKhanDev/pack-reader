@@ -1,0 +1,49 @@
+part,file,expected,got,reason
+1,rec/8803206100862.jpg,8803206100862,,no barcode decoded
+1,single_test/7640156951059.jpg,7640156951059,,no barcode decoded
+1,single_test/8850329422012.jpg,8850329422012,,no barcode decoded
+1,single_test/7611512000025.jpg,7611512000025,,no barcode decoded
+1,single_test/4010976381412.jpg,4010976381412,www.libella.de,decoded a different code
+1,single_test/5032722313637.jpg,5032722313637,,no barcode decoded
+1,single_test/4260177785469.jpg,4260177785469,,no barcode decoded
+1,rec/8808739000504.jpg,8808739000504,,no barcode decoded
+1,single_test/5099303017605.jpg,5099303017605,,no barcode decoded
+1,single_test/0016000502666.jpg,0016000502666,,no barcode decoded
+1,single_test/7624841023177.jpg,7624841023177,,no barcode decoded
+1,rec/3564700014660.jpg,3564700014660,,no barcode decoded
+1,single_test/3175681241091.jpg,3175681241091,,no barcode decoded
+1,rec/8801045494302.jpg,8801045494302,,no barcode decoded
+1,single_test/7613413711178.jpg,7613413711178,7613413711994,decoded a different code
+1,single_test/7613269887171.jpg,7613269887171,,no barcode decoded
+1,rec/7312040090709.jpg,7312040090709,,no barcode decoded
+1,single_test/8801045202211.jpg,8801045202211,,no barcode decoded
+1,single_test/0858764000350.jpg,0858764000350,,no barcode decoded
+1,single_test/3848231873959.jpg,3848231873959,8801237813959,decoded a different code
+1,rec/3760166270453.jpg,3760166270453,,no barcode decoded
+1,rec/0040293982249.jpg,0040293982249,,no barcode decoded
+1,single_test/7640175926083.jpg,7640175926083,,no barcode decoded
+1,single_test/5023751000322.jpg,5023751000322,,no barcode decoded
+1,single_test/8936017360634.jpg,8936017360634,,no barcode decoded
+1,rec/3700194100117.jpg,3700194100117,,no barcode decoded
+1,single_test/7613036223041.jpg,7613036223041,,no barcode decoded
+1,single_test/3256222978178.jpg,3256222978178,,no barcode decoded
+1,rec/8002266000017-01.jpg,8002266000017,,no barcode decoded
+1,rec/3292992003993.jpg,3292992003993,,no barcode decoded
+1,single_test/5060388318161.jpg,5060388318161,,no barcode decoded
+1,single_test/5000169292037.jpg,5000169292037,,no barcode decoded
+1,single_test/7613269780076.jpg,7613269780076,,no barcode decoded
+1,single_test/5054070299043.jpg,5054070299043,,no barcode decoded
+1,single_test/5900334007421.jpg,5900334007421,,no barcode decoded
+1,rec/7613404013885.jpg,7613404013885,,no barcode decoded
+1,rec/0022796916167.jpg,0022796916167,,no barcode decoded
+1,rec/3254550047528.jpg,3254550047528,,no barcode decoded
+1,rec/8809049866460.jpg,8809049866460,,no barcode decoded
+1,single_test/7640107818653.jpg,7640107818653,,no barcode decoded
+1,single_test/5010358218472.jpg,5010358218472,,no barcode decoded
+1,single_test/7610163101013.jpg,7610163101013,,no barcode decoded
+1,single_test/5000169024904.jpg,5000169024904,,no barcode decoded
+1,single_test/7622210632845.jpg,7622210632845,,no barcode decoded
+1,single_test/7640134521090_1.jpg,7640134521090,,no barcode decoded
+1,rec/3760091970275.jpg,3760091970275,,no barcode decoded
+1,rec/8411135441019.jpg,8411135441019,,no barcode decoded
+1,single_test/5701001475174.jpg,5701001475174,,no barcode decoded

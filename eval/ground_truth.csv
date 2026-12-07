@@ -1,0 +1,3 @@
+package_id,image_files,barcode,expiry_date,expected_category,split
+example_001,example_001_front.jpg;example_001_back.jpg,4006381333931,2027-05-31,Pass,tune
+example_002,example_002.jpg,5901234123457,2025-01-31,Reject,test

@@ -1,0 +1,38 @@
+# Evaluation config for eval/run_eval.py. Paths are relative to the repo root.
+seed: 42
+
+# Prices used to turn measured token counts into cost. Taken from the provider's own page;
+# re-check before quoting cost. Environment variables PACK_READER_VLM_PRICE_* override these.
+vlm_prices:
+  model: gpt-6-luna
+  input_per_1m_usd: 0.10
+  output_per_1m_usd: 0.50
+  source: https://developers.openai.com/api/docs/models/gpt-6-luna.md
+  checked: 2026-12-07
+
+# Part 1: barcode reading on the DEAL KAIST EAN-13 dataset (public).
+part1:
+  dataset_dirs:                 # rec (1,200) + single_test (2,000) = the 3,200 EAN-13 images
+    - eval/datasets/barcode/barcode_bb/rec
+    - eval/datasets/barcode/barcode_bb/single_test
+  sample_size: 300              # random sample, fixed seed
+
+# Part 2: date-code reading on ExpDate Products-Real, evaluation split (public).
+part2:
+  dataset_dir: eval/datasets/expdate/Products-Real/evaluation
+  ocr_sample_size: null         # null = the whole test set
+  vlm_sample_size: 100          # random subset for the VLM (cost control)
+  # The photos were taken around 2020-2021 (expiry years in the labels are mostly 2021-2023).
+  # passes_format_check() compares against "today", so we evaluate as if run on this date;
+  # otherwise every date before 2024 would fail the check. Not tuned on results.
+  reference_date: 2021-06-30
+
+# Part 3: end-to-end categories on your own photos.
+part3:
+  ground_truth: eval/ground_truth.csv
+  photos_dir: data/photos
+  rules: rules/factory.yaml
+  expected_barcodes: []          # barcode(s) that are "right" for the factory run
+  split: test                    # report on this split only (tune on "tune")
+  vlm_mode: fallback
+  today: null                    # date the expected categories were labelled on (null = today)

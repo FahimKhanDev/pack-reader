@@ -58,3 +58,43 @@ Choices made while building, with the reason. Newest at the bottom of each secti
   never redistribute images.
 - Archive contents were inspected remotely (HTTP range requests on the zip central directory,
   `download_datasets.py --list`) before writing loaders.
+- `barcode_bb.zip` holds two folders, `rec` (1,200) and `single_test` (2,000); together they are the
+  3,200 EAN-13 images the dataset lists, all named by code. Part 1 samples from both.
+
+## Vision LLM
+- Default model **gpt-6-luna**: the OpenAI SDK's model list plus OpenAI's model page show it is the
+  lowest-cost current model with image input and structured outputs. Prices for cost reporting
+  ($0.10 / $0.50 per 1M input / output tokens) come from OpenAI's own model page, are stored in
+  `eval/config.yaml` and `.env.example` with the source URL and check date, and can be overridden by env.
+- Responses API with a strict JSON schema; `detail: "high"` on the (≤1024 px) images.
+
+## Rules
+- Factory rules add one rule the brief didn't list, between "barcode unreadable" and "wrong product":
+  if no expected barcode is configured for the run, the package goes to **Manual check** instead of
+  silently passing.
+- `date_read` means a date was parsed **and** passed the format check (after the VLM fallback).
+- Barcodes are compared ignoring leading zeros so UPC-A and its EAN-13 form match.
+
+## Barcode (after part 1)
+- Part 1 showed the ladder stopping on a QR code (`www.libella.de`) because any format ended the
+  search. Now only a retail code ends the ladder; a non-retail code is kept as a fallback. (The
+  read rate on that sample did not change: that image has no decodable EAN.)
+- One "misread" in part 1 (`single_test/3848231873959.jpg`) is a dataset label error: the printed
+  digits are `8 801237 813959`, which is what we decode. The metric is left strict (counted as a
+  failure); Zenodo notes "not over 25 errors" in the labels.
+
+## Evaluation
+- **Part 2 ground truth** is built from the dataset's own day/month/year component transcriptions,
+  not from our parser, so parser bugs can't inflate the score. Month-only labels → last day of the
+  month (same convention as the parser). Images whose `exp` label has no year (10) are excluded and
+  reported as unscorable.
+- **Reference date for part 2.** `passes_format_check` is relative to "today"; the ExpDate photos were
+  taken around 2020–2021 (labelled expiry years are mostly 2021–2023), so part 2 evaluates as of
+  2021-06-30. Without this every date before 2024 would fail the check and be escalated.
+- **Cascade on the VLM subset.** The VLM runs on a fixed-seed random subset (100) for cost; VLM-only,
+  cascade and OCR-on-the-same-subset numbers are all reported on that subset so they are comparable.
+- **Parallel OCR for part 2.** EasyOCR detection takes ~6–8 s per 1,455 px image on this CPU, so the
+  655-image run uses 4 worker processes. Latency in part 2 is therefore measured under load and is
+  labelled as such; part 3 runs single-process.
+- Per-image results are cached in `eval/runs/` so an interrupted run resumes and VLM calls are not
+  paid twice.

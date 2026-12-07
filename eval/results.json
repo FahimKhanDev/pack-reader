@@ -1,0 +1,381 @@
+{
+  "vlm_prices": {
+    "model": "gpt-6-luna",
+    "input_per_1m_usd": 0.1,
+    "output_per_1m_usd": 0.5,
+    "source": "https://developers.openai.com/api/docs/models/gpt-6-luna.md",
+    "checked": "2026-12-07"
+  },
+  "part1": {
+    "dataset": "DEAL KAIST Lab EAN-13 barcode dataset (Do & Kim, arXiv:2102.07354), barcode_bb/{rec,single_test}",
+    "dataset_size": 3200,
+    "sample_size": 300,
+    "seed": 42,
+    "read_rate": 0.84,
+    "correct": 252,
+    "misread": 3,
+    "not_decoded": 45,
+    "successful_attempt": {
+      "raw": 224,
+      "upscale": 13,
+      "clahe": 12,
+      "sharpen": 3
+    },
+    "latency_barcode": {
+      "n": 300,
+      "median_ms": 97.6,
+      "p90_ms": 546.8
+    },
+    "image_long_side_median_px": 1221
+  },
+  "part3": {
+    "dataset": "Own photos (eval/ground_truth.csv)",
+    "packages_in_csv": 2,
+    "split": "test",
+    "packages_in_split": 1,
+    "missing_photos": [
+      "example_002"
+    ],
+    "status": "no photos yet: add them to data/photos/ and rows to eval/ground_truth.csv",
+    "n": 0
+  },
+  "failures": [
+    {
+      "part": 1,
+      "file": "rec/8803206100862.jpg",
+      "expected": "8803206100862",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/7640156951059.jpg",
+      "expected": "7640156951059",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/8850329422012.jpg",
+      "expected": "8850329422012",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/7611512000025.jpg",
+      "expected": "7611512000025",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/4010976381412.jpg",
+      "expected": "4010976381412",
+      "got": "www.libella.de",
+      "reason": "decoded a different code"
+    },
+    {
+      "part": 1,
+      "file": "single_test/5032722313637.jpg",
+      "expected": "5032722313637",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/4260177785469.jpg",
+      "expected": "4260177785469",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "rec/8808739000504.jpg",
+      "expected": "8808739000504",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/5099303017605.jpg",
+      "expected": "5099303017605",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/0016000502666.jpg",
+      "expected": "0016000502666",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/7624841023177.jpg",
+      "expected": "7624841023177",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "rec/3564700014660.jpg",
+      "expected": "3564700014660",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/3175681241091.jpg",
+      "expected": "3175681241091",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "rec/8801045494302.jpg",
+      "expected": "8801045494302",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/7613413711178.jpg",
+      "expected": "7613413711178",
+      "got": "7613413711994",
+      "reason": "decoded a different code"
+    },
+    {
+      "part": 1,
+      "file": "single_test/7613269887171.jpg",
+      "expected": "7613269887171",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "rec/7312040090709.jpg",
+      "expected": "7312040090709",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/8801045202211.jpg",
+      "expected": "8801045202211",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/0858764000350.jpg",
+      "expected": "0858764000350",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/3848231873959.jpg",
+      "expected": "3848231873959",
+      "got": "8801237813959",
+      "reason": "decoded a different code"
+    },
+    {
+      "part": 1,
+      "file": "rec/3760166270453.jpg",
+      "expected": "3760166270453",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "rec/0040293982249.jpg",
+      "expected": "0040293982249",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/7640175926083.jpg",
+      "expected": "7640175926083",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/5023751000322.jpg",
+      "expected": "5023751000322",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/8936017360634.jpg",
+      "expected": "8936017360634",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "rec/3700194100117.jpg",
+      "expected": "3700194100117",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/7613036223041.jpg",
+      "expected": "7613036223041",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/3256222978178.jpg",
+      "expected": "3256222978178",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "rec/8002266000017-01.jpg",
+      "expected": "8002266000017",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "rec/3292992003993.jpg",
+      "expected": "3292992003993",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/5060388318161.jpg",
+      "expected": "5060388318161",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/5000169292037.jpg",
+      "expected": "5000169292037",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/7613269780076.jpg",
+      "expected": "7613269780076",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/5054070299043.jpg",
+      "expected": "5054070299043",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/5900334007421.jpg",
+      "expected": "5900334007421",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "rec/7613404013885.jpg",
+      "expected": "7613404013885",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "rec/0022796916167.jpg",
+      "expected": "0022796916167",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "rec/3254550047528.jpg",
+      "expected": "3254550047528",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "rec/8809049866460.jpg",
+      "expected": "8809049866460",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/7640107818653.jpg",
+      "expected": "7640107818653",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/5010358218472.jpg",
+      "expected": "5010358218472",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/7610163101013.jpg",
+      "expected": "7610163101013",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/5000169024904.jpg",
+      "expected": "5000169024904",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/7622210632845.jpg",
+      "expected": "7622210632845",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/7640134521090_1.jpg",
+      "expected": "7640134521090",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "rec/3760091970275.jpg",
+      "expected": "3760091970275",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "rec/8411135441019.jpg",
+      "expected": "8411135441019",
+      "got": "",
+      "reason": "no barcode decoded"
+    },
+    {
+      "part": 1,
+      "file": "single_test/5701001475174.jpg",
+      "expected": "5701001475174",
+      "got": "",
+      "reason": "no barcode decoded"
+    }
+  ],
+  "generated_at": "2026-12-07 12:25 UTC"
+}

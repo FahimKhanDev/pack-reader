@@ -48,6 +48,27 @@ def test_low_contrast_tiny_barcode_uses_a_retry_step():
         assert result.attempt in {"raw", "clahe", "upscale", "sharpen"}
 
 
+def test_non_retail_code_does_not_stop_the_ladder(monkeypatch):
+    class Fmt:
+        def __init__(self, name):
+            self.name = name
+
+    class Pt:
+        x = y = 1
+
+    class Pos:
+        top_left = top_right = bottom_right = bottom_left = Pt()
+
+    class Fake:
+        def __init__(self, text, fmt):
+            self.text, self.format, self.valid, self.position = text, Fmt(fmt), True, Pos()
+
+    answers = iter([[Fake("www.example.com", "QRCode")], [], [Fake("4006381333931", "EAN13")], []])
+    monkeypatch.setattr(barcode.zxingcpp, "read_barcodes", lambda img: next(answers))
+    result = barcode.read_barcode(np.zeros((50, 50, 3), np.uint8))
+    assert result.text == "4006381333931" and result.attempt == "upscale"
+
+
 def test_prefers_retail_format():
     class Fake:
         def __init__(self, text, fmt):
