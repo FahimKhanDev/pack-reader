@@ -101,14 +101,14 @@ Measured by `eval/run_eval.py`; the table below is rendered from `eval/results.j
 latencies and the failure list: [eval/results.md](eval/results.md). "—" means not measured yet.
 
 <!-- results:start -->
-_From `eval/results.json`, generated 2026-12-07 12:25 UTC._
+_From `eval/results.json`, generated 2026-12-07 13:27 UTC._
 
 | Part | Data | Sample | Result |
 |---|---|---|---|
 | 1. Barcode read rate | DEAL KAIST EAN-13 (public) | 300 images | 84.0% (median 98 ms) |
-| 2. Date exact match, OCR only | ExpDate Products-Real test (public) | — images | — (median —) |
-| 2. Date exact match, VLM only | same, random subset | — images | — |
-| 2. Date exact match, OCR → VLM cascade | same subset | — images | —, — escalated, — VLM cost / 1,000 images |
+| 2. Date exact match, OCR only | ExpDate Products-Real test (public) | 655 images | 55.9% (median 9,809 ms, 3 OCR processes in parallel) |
+| 2. Date exact match, VLM only | same, random subset | 100 images | 81.0% |
+| 2. Date exact match, OCR → VLM cascade | same subset | 100 images | 79.0%, 22.0% escalated, $0.0595 VLM cost / 1,000 images |
 | 3. Category accuracy | Own photos, split `test` | — packages (2 in CSV) | —; OFF hit rate —; — escalated |
 <!-- results:end -->
 

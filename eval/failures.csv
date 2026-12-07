@@ -47,3 +47,332 @@ part,file,expected,got,reason
 1,rec/3760091970275.jpg,3760091970275,,no barcode decoded
 1,rec/8411135441019.jpg,8411135441019,,no barcode decoded
 1,single_test/5701001475174.jpg,5701001475174,,no barcode decoded
+2-ocr,test_00002.jpg,2021-11-11,2001-11-30,failed format check (read 2001-11-30)
+2-ocr,test_00006.jpg,2021-06-09,2020-12-31,wrong date (raw: '2020.12 1073')
+2-ocr,test_00007.jpg,2021-08-14,,no date read (text: '202108.44\nSAPETICE\nUNTE: TLOHMEZ} =02}\nS')
+2-ocr,test_00008.jpg,2021-12-22,,no date read (text: 'TIHC TD 138/282 [GED KQNCDHOBHOQUNPEANUTSPRUDUE MI DOVEBWGJ?')
+2-ocr,test_00011.jpg,2022-04-30,2059-03-31,failed format check (read 2059-03-31)
+2-ocr,test_00014.jpg,2020-12-21,2020-12-31,wrong date (raw: '2020.12')
+2-ocr,test_00017.jpg,2022-01-20,2022-01-31,"wrong date (raw: 'GIVENET OTOLUIY 2022. 01,.20 OT01EHY (8843')"
+2-ocr,test_00018.jpg,2021-05-18,,no date read (text: 'MFD IE1R2U9 D @\nEXP:18/05/2021 B 02\nA1\nITG\n3 882 47/82 NFC 4')
+2-ocr,test_00020.jpg,2023-06-22,2023-06-30,"wrong date (raw: '22,06.2023')"
+2-ocr,test_00021.jpg,2021-03-18,2018-03-21,failed format check (read 2018-03-21)
+2-ocr,test_00023.jpg,2021-03-16,2082-08-31,failed format check (read 2082-08-31)
+2-ocr,test_00024.jpg,2021-03-13,2013-03-31,failed format check (read 2013-03-31)
+2-ocr,test_00026.jpg,2022-04-30,2030-04-22,failed format check (read 2030-04-22)
+2-ocr,test_00029.jpg,2021-03-28,,no date read (text: '2021 HIPSWWFEHA 1\n062 4 0 3 8 1 8 4 Q2 5\nME')
+2-ocr,test_00030.jpg,2021-05-05,,no date read (text: '857122021.05\n12\nT71\n2304 EXA #LZ ZCX %017 ELIQI\n90/4GZA4C1.')
+2-ocr,test_00035.jpg,2022-09-08,2021-06-30,wrong date (raw: '06.21 L')
+2-ocr,test_00036.jpg,2023-09-28,2023-09-23,wrong date (raw: 'EXP 2023-09-23')
+2-ocr,test_00037.jpg,2022-02-10,2002-10-31,failed format check (read 2002-10-31)
+2-ocr,test_00038.jpg,2021-01-27,2038-02-28,failed format check (read 2038-02-28)
+2-ocr,test_00039.jpg,2023-01-24,2023-01-31,wrong date (raw: '2023.01 24 09806')
+2-ocr,test_00042.jpg,2021-08-21,2021-08-02,wrong date (raw: '2021.08.2')
+2-ocr,test_00044.jpg,2022-01-06,2022-01-31,"wrong date (raw: '2022. 01, 06 DVAO}')"
+2-ocr,test_00045.jpg,2021-08-08,2021-08-31,"wrong date (raw: '#8J2 2021.08,08 JFGI')"
+2-ocr,test_00047.jpg,2022-03-09,2019-03-02,wrong date (raw: '02.03.19 [AZI')
+2-ocr,test_00057.jpg,2023-02-15,2023-02-28,wrong date (raw: '2023.02.151')
+2-ocr,test_00058.jpg,2022-12-13,,no date read (text: 'NO BRAND\nMADE FOR CONSUMER\n221*13 43E1\nMILKTEA(ORIGINAL)\nEP*')
+2-ocr,test_00071.jpg,2021-03-21,,no date read (text: '3\n7E8E425707244425343272422 1789(330 KCAL) 337202427434 2114')
+2-ocr,test_00074.jpg,2021-04-02,2002-04-21,failed format check (read 2002-04-21)
+2-ocr,test_00075.jpg,2021-09-30,2021-03-30,wrong date (raw: '30-03-2021 D4UDZ')
+2-ocr,test_00076.jpg,2021-01-22,2022-01-21,wrong date (raw: 'BES BEFORE: 21.01.22 920G 08.56 0210 209')
+2-ocr,test_00078.jpg,2021-11-17,2017-11-30,failed format check (read 2017-11-30)
+2-ocr,test_00092.jpg,2020-02-18,2018-02-28,failed format check (read 2018-02-28)
+2-ocr,test_00093.jpg,2024-01-14,2014-01-31,failed format check (read 2014-01-31)
+2-ocr,test_00094.jpg,2021-11-17,,no date read (text: 'HBEHL 7488 WGG 713 42133 3NH NAGO} 200 8 100 % 4332VH\nIGRZG ')
+2-ocr,test_00096.jpg,2021-01-07,,"no date read (text: ""Z@2L.0L.07\n95J0 KIGZT\n'AIL?? ~ 822 -\n@NE? 38HE7E1_V\nAIE32JF0"")"
+2-ocr,test_00099.jpg,2023-09-17,3023-09-17,failed format check (read 3023-09-17)
+2-ocr,test_00102.jpg,2023-10-15,2023-10-31,wrong date (raw: 'BB: 2023.10 15')
+2-ocr,test_00106.jpg,2022-10-22,,"no date read (text: 'OLITALIA\n{151 .42G4: 24/34017 (182 2)""433 500ML(A, VZ)LJG %7')"
+2-ocr,test_00107.jpg,2022-10-12,,no date read (text: '0 CONDWNENIO IIUFO EXEA DOEXTRA VERGINE DI OLVA VERCINE [ BI')
+2-ocr,test_00110.jpg,2021-06-10,,no date read (text: 'DE CECCO\nSEMOLA DI RIMACINATA GRANO DURO\nRICAVATA SAPIENTEME')
+2-ocr,test_00112.jpg,2023-11-17,2011-01-31,failed format check (read 2011-01-31)
+2-ocr,test_00114.jpg,2022-01-17,2022-01-31,wrong date (raw: '2022 .01. 1733')
+2-ocr,test_00115.jpg,2021-07-11,,no date read (text: '28\n2\nIER DE PREFERENCE AVANT LE HOUDBASTEOS HALTBAR BIS PRO:')
+2-ocr,test_00116.jpg,2021-12-01,2021-12-31,wrong date (raw: '2021.12.')
+2-ocr,test_00118.jpg,2022-12-21,2022-12-31,wrong date (raw: '2022 . 12.2103 PROSOT')
+2-ocr,test_00122.jpg,2023-12-21,2021-12-22,wrong date (raw: '22.12.21')
+2-ocr,test_00123.jpg,2022-12-19,2022-12-31,wrong date (raw: '2022.12.191')
+2-ocr,test_00124.jpg,2021-06-22,,"no date read (text: ""2412*882 THE JVCE WORLD 'S TROPICANA BRAND NO:\nOPICANA PURE]"")"
+2-ocr,test_00125.jpg,2021-12-08,2021-12-31,wrong date (raw: '2021. 12 .082H1')
+2-ocr,test_00135.jpg,2022-11-30,,no date read (text: 'CEAVERTEREL INEREDIENTE GOCOD 5721315 BWA\nFIBRH 95 DAV. GESA')
+2-ocr,test_00137.jpg,2021-11-24,,no date read (text: '221\nPEACOCK\n2021.141.24111 EAL MI\nCKOCOLA TF\nCARAMEL _ TOFFE')
+2-ocr,test_00139.jpg,2021-12-14,2022-06-30,"wrong date (raw: '0E2 OYAL FAMILY FOOD BME ENUII(H?UU 1103, 92HY, #B, KO/G;, 5')"
+2-ocr,test_00140.jpg,2022-01-24,,no date read (text: '@D 2%712714 84838 JEE 26% 20220L.241 91224045% 01+LZIGTA 816')
+2-ocr,test_00141.jpg,2021-07-01,,no date read (text: 'CHOCOCHIP BROHHIE\nEBF 9478763028 COOKIE :31418431')
+2-ocr,test_00144.jpg,2021-03-25,,"no date read (text: ""21.0_ 'SWOAEB\n0 1 2"")"
+2-ocr,test_00158.jpg,2021-07-17,,no date read (text: 'SUEETJELLY\nPYJV 4QE944`\n9H4Z2I243\nHACCP 3 2 SWEER PRETX\n0444')
+2-ocr,test_00159.jpg,2021-10-29,2058-08-31,failed format check (read 2058-08-31)
+2-ocr,test_00164.jpg,2021-02-02,,no date read (text: '202. 02 02\n21.C642 2\n48+21 {44I8112 2R3 7332\n852 KATANA 71 0')
+2-ocr,test_00165.jpg,2021-06-11,2020-09-11,wrong date (raw: '11.09.2020')
+2-ocr,test_00166.jpg,2021-03-15,2021-03-31,"wrong date (raw: ""'2021.03,15"")"
+2-ocr,test_00170.jpg,2022-01-14,2022-01-31,wrong date (raw: '2022.01.14151 HACCP')
+2-ocr,test_00171.jpg,2021-07-23,2021-07-31,wrong date (raw: '2021. 07 23')
+2-ocr,test_00172.jpg,2021-06-06,2006-06-01,failed format check (read 2006-06-01)
+2-ocr,test_00173.jpg,2021-11-29,,no date read (text: 'O~\nWHIH 221713 [8484\n01Z4013: %8T\n743GT 5T4421 982141\nE*7841')
+2-ocr,test_00176.jpg,2022-02-02,2022-02-04,wrong date (raw: '2022.02.04K')
+2-ocr,test_00178.jpg,2022-06-04,2022-08-04,wrong date (raw: 'IVAO _ 2022/08/04 3C423 193508 Y088241')
+2-ocr,test_00179.jpg,2022-10-29,,"no date read (text: '9R RA4\n[0K89 @84 04244,444,3244,14714 (I2 MOL= NIL, AIEYDZ( ')"
+2-ocr,test_00181.jpg,2022-01-20,,"no date read (text: ""23,\n3\nSKITTLES)\nALEMON ALAVAY\n8\nRRAPE' HAVOVE VBERAS ) { HAV"")"
+2-ocr,test_00182.jpg,2021-10-28,2028-10-21,failed format check (read 2028-10-21)
+2-ocr,test_00183.jpg,2022-01-11,2011-01-22,failed format check (read 2011-01-22)
+2-ocr,test_00184.jpg,2021-10-22,2015-12-31,failed format check (read 2015-12-31)
+2-ocr,test_00187.jpg,2022-11-20,,"no date read (text: 'IE 08 2 1 401319, 767003 5 E 42 TIO 40 RO +J 48 + ! 04 V 1 J')"
+2-ocr,test_00188.jpg,2021-12-15,2021-12-31,wrong date (raw: '2021/12/45')
+2-ocr,test_00189.jpg,2022-03-01,,no date read (text: 'M(\nMAATSCM2\nDRCCR SNAE FARM 388 48210G 02 ATH [383 82\nOT\nTB\n')
+2-ocr,test_00190.jpg,2023-09-01,2023-09-30,wrong date (raw: '01 09 .2023')
+2-ocr,test_00192.jpg,2026-01-09,2026-01-03,"wrong date (raw: '20260103,')"
+2-ocr,test_00193.jpg,2022-12-30,2022-12-31,"wrong date (raw: '2022.12,30')"
+2-ocr,test_00194.jpg,2025-08-14,2014-08-31,failed format check (read 2014-08-31)
+2-ocr,test_00198.jpg,2022-06-11,2050-02-28,failed format check (read 2050-02-28)
+2-ocr,test_00199.jpg,2025-12-31,2029-05-31,failed format check (read 2029-05-31)
+2-ocr,test_00200.jpg,2021-10-28,,no date read (text: '9\n! 1 IZ L 095 E 28 10 21 ] ; 8 1 3 1 1 1 2\n48\n{ 3')
+2-ocr,test_00206.jpg,2021-09-07,,no date read (text: '1Y\nALU NKO F 3H\n0')
+2-ocr,test_00208.jpg,2021-12-25,2024-09-30,wrong date (raw: '9/24 44 % 42 2YA441Z| UZFLCT; 2 E4Z =2 W32 7134 42')
+2-ocr,test_00209.jpg,2022-02-04,2022-08-25,"wrong date (raw: ""78 932 8 0 325 'JKOLWG 93835 X 25 8 2022.02. 041HE 79 E01 *I"")"
+2-ocr,test_00211.jpg,2021-06-12,2015-05-31,failed format check (read 2015-05-31)
+2-ocr,test_00212.jpg,2021-06-05,2048-05-31,failed format check (read 2048-05-31)
+2-ocr,test_00215.jpg,2021-05-19,,no date read (text: 'CONSUMIR COUESMS DERDE GRC8 TEN MINSTE PREREENREAIANTWVANIIV')
+2-ocr,test_00216.jpg,2021-08-13,2050-09-30,failed format check (read 2050-09-30)
+2-ocr,test_00217.jpg,2023-08-31,,no date read (text: 'PARTI NO: 0 7 8 6 9 0\nSON KULL. TA 8 | 2 0 ? 3')
+2-ocr,test_00218.jpg,2021-01-10,2001-10-31,failed format check (read 2001-10-31)
+2-ocr,test_00221.jpg,2022-11-12,2012-11-30,failed format check (read 2012-11-30)
+2-ocr,test_00224.jpg,2022-06-15,2022-06-01,wrong date (raw: '01 LEE 2022.06.1 576XIFSJ')
+2-ocr,test_00225.jpg,2022-02-20,2020-11-21,wrong date (raw: 'MFG 21/11/2020 J231J')
+2-ocr,test_00227.jpg,2022-01-31,,no date read (text: 'M @AIS\n91ALKIST\n[\nEXP:01 2022\n6.1.207 4\nSARAN PENYAJIAN')
+2-ocr,test_00228.jpg,2020-10-19,2020-10-01,wrong date (raw: '1 10 2020')
+2-ocr,test_00230.jpg,2021-05-16,2042-07-31,failed format check (read 2042-07-31)
+2-ocr,test_00231.jpg,2022-09-10,2022-09-30,"wrong date (raw: '(EM1/ 2022.09,10')"
+2-ocr,test_00240.jpg,2021-10-11,2021-10-31,wrong date (raw: '2021.10. {1')
+2-ocr,test_00241.jpg,2024-05-31,,"no date read (text: 'COCAGNZ\nSINCE 490S\n130880"" PEO POIDS NET PESOEESCORRIDO POLD')"
+2-ocr,test_00242.jpg,2021-10-08,2021-10-09,wrong date (raw: '825T: BY 2021-10-09')
+2-ocr,test_00243.jpg,2021-09-15,2021-04-15,wrong date (raw: 'IST BY 2021-04-15')
+2-ocr,test_00251.jpg,2023-04-28,2023-04-30,wrong date (raw: 'EXP.APR-23-2023')
+2-ocr,test_00254.jpg,2021-03-18,2021-03-31,wrong date (raw: '2021.03.181')
+2-ocr,test_00255.jpg,2021-04-28,2021-04-30,wrong date (raw: '83218.2021.04.287X/ 19.09')
+2-ocr,test_00256.jpg,2021-12-27,,"no date read (text: '"" 50\n11&\n%OJZI 2218 \'OILL 88 LET 2020_ 2021 32:2836*35 #4 27')"
+2-ocr,test_00258.jpg,2021-02-28,2028-02-21,failed format check (read 2028-02-21)
+2-ocr,test_00260.jpg,2023-01-13,,"no date read (text: '7990\n""F\n25490 0DXKISW 98=AOXH SEMPIO LOTUS ROOT & BURDOCK 44')"
+2-ocr,test_00262.jpg,2023-01-20,2023-01-31,wrong date (raw: '2023.01 20 0 0')
+2-ocr,test_00264.jpg,2021-04-02,2002-04-30,failed format check (read 2002-04-30)
+2-ocr,test_00265.jpg,2021-06-28,,no date read (text: 'ZOT 232 4 @5 KK5 MARR_3 9T913 224 2XIEL HSEQ 3*F2I MEE5 NLAZ')
+2-ocr,test_00268.jpg,2021-11-19,2019-11-30,"wrong date (raw: 'AIIMARKET KXREU OK 2021,11.19-')"
+2-ocr,test_00273.jpg,2021-07-03,,no date read (text: '03 JJUL 2021\n81Z 05:50')
+2-ocr,test_00277.jpg,2021-08-24,,no date read (text: '8\n3 5 1\n2020 06 24\n2021 08 24\n4')
+2-ocr,test_00278.jpg,2021-06-30,,no date read (text: 'M\nL 0 F 1\nBEST BEFORE\n2021 06 30\nHBIBATE')
+2-ocr,test_00280.jpg,2021-04-04,,no date read (text: '21.04.D4H1 VCA:')
+2-ocr,test_00282.jpg,2021-05-24,2024-05-31,wrong date (raw: 'C:15138 T:I1.09 2021 05.24')
+2-ocr,test_00287.jpg,2023-12-06,2023-12-31,"wrong date (raw: 'AIIMARKET JOODATRKETCOKR FOOD 8321@ : E!E718401. 2023.12,062')"
+2-ocr,test_00293.jpg,2021-08-15,2021-02-15,wrong date (raw: '88712; 2021.02.15 )4T|')
+2-ocr,test_00298.jpg,2023-06-02,2071-09-30,failed format check (read 2071-09-30)
+2-ocr,test_00299.jpg,2022-06-15,,"no date read (text: '""ETBEFONE 20220665\nJU20! 1842\nEAGH UME SNOW THEN FARMERS PRO')"
+2-ocr,test_00301.jpg,2021-08-30,2073-03-31,failed format check (read 2073-03-31)
+2-ocr,test_00302.jpg,2023-03-02,2023-03-31,wrong date (raw: '03/2023')
+2-ocr,test_00303.jpg,2022-05-15,,no date read (text: '1 2\n81 83 81 0 2 I 1 H I H 9 1 EXP: 15.05..2022 DIA\nHH 1 1 5')
+2-ocr,test_00306.jpg,2021-02-25,2021-02-28,"wrong date (raw: '2021.02,25')"
+2-ocr,test_00307.jpg,2021-04-07,2021-04-30,wrong date (raw: '2021.04.07031')
+2-ocr,test_00312.jpg,2021-04-13,2009-04-30,failed format check (read 2009-04-30)
+2-ocr,test_00316.jpg,2022-01-04,,no date read (text: '0238\n624G249424432 URIL\n1IZ4121 ENAATEEANN\nD 80D\n60A1 4A09IN')
+2-ocr,test_00317.jpg,2021-07-15,2021-07-31,"wrong date (raw: '2021.07,15 A')"
+2-ocr,test_00318.jpg,2021-11-11,2082-03-31,failed format check (read 2082-03-31)
+2-ocr,test_00320.jpg,2024-02-13,2013-02-28,failed format check (read 2013-02-28)
+2-ocr,test_00321.jpg,2021-07-20,2020-07-31,wrong date (raw: '2021 07.20')
+2-ocr,test_00323.jpg,2022-01-01,2022-01-31,"wrong date (raw: '2022. 01. 0 1""')"
+2-ocr,test_00324.jpg,2022-08-03,,no date read (text: '2022 08 D3\nJE JEAL ZAA U YA\n81@1 @MLQ 7AG SDD 133420 101455')
+2-ocr,test_00325.jpg,2020-07-22,,no date read (text: 'J <\nSLICED\nALMOND\nEVERY DAY WITH FRESH NUT\nFOR OUR FAMILY!\n2')
+2-ocr,test_00326.jpg,2023-03-31,,"no date read (text: '16U-737-7926\n{330ZS.9A73023 B 085IM01\n1\nCUSTOWGL ""WIVT_GTO.C')"
+2-ocr,test_00327.jpg,2021-05-19,2019-05-31,wrong date (raw: '2021 05.19WT1')
+2-ocr,test_00329.jpg,2022-11-14,2011-04-30,failed format check (read 2011-04-30)
+2-ocr,test_00334.jpg,2021-04-24,2019-10-24,wrong date (raw: 'BEST BEFORE FG 24 OCT 2019 24 APR 2021 0 C % 995D WMMH ICNOA')
+2-ocr,test_00337.jpg,2021-09-11,,no date read (text: 'CRUNOY 56\n0E 18335 BALD\nNUSE\nWERDNOA\nLEIOLAND DE-OKO-001 E40')
+2-ocr,test_00338.jpg,2021-09-12,2021-09-02,wrong date (raw: '4 2.09.2021')
+2-ocr,test_00339.jpg,2021-06-13,1391-06-30,failed format check (read 1391-06-30)
+2-ocr,test_00340.jpg,2021-05-17,2024-05-17,wrong date (raw: '2024.05.17')
+2-ocr,test_00343.jpg,2022-09-27,2027-09-30,wrong date (raw: '2022 09. 27')
+2-ocr,test_00344.jpg,2022-06-30,2049-05-31,failed format check (read 2049-05-31)
+2-ocr,test_00345.jpg,2022-04-08,2020-10-08,wrong date (raw: '85 T BEFORE DATE: 98.04.2022 5201-282.20 0101510 39*18 10T9€')
+2-ocr,test_00349.jpg,2021-11-11,2011-11-21,failed format check (read 2011-11-21)
+2-ocr,test_00350.jpg,2021-03-24,2021-03-31,wrong date (raw: '2021.03.241111')
+2-ocr,test_00351.jpg,2021-10-31,,no date read (text: 'IER\nWC> J1Z /043158/043 60 JE2 18C0 ( UIUENA WUNIPOS SPI (SA')
+2-ocr,test_00363.jpg,2021-11-03,2003-11-21,failed format check (read 2003-11-21)
+2-ocr,test_00364.jpg,2020-05-28,,"no date read (text: ""NORIEEIUS\n01X8:?\nWILD FLOWOR HONE)\n45494.33 V93 300G '92% # "")"
+2-ocr,test_00365.jpg,2021-02-28,2028-02-29,failed format check (read 2028-02-29)
+2-ocr,test_00368.jpg,2021-01-02,2023-02-28,"wrong date (raw: '2021,01.02 B 02.23 ?938')"
+2-ocr,test_00369.jpg,2022-07-27,,"no date read (text: ""251009\n483 BLACK PEPPER POWDER\n#-W008CR1\n450 G\n@9 '932 V2UPW"")"
+2-ocr,test_00370.jpg,2021-10-08,,"no date read (text: '118W3\n182450954\n115\n#IAY\n4UT 93903\n1049 132HE867\nKIP ""813W22')"
+2-ocr,test_00372.jpg,2020-12-10,,no date read (text: 'KFC\nKRC HI3\nMEKDZ3E 1:34')
+2-ocr,test_00373.jpg,2020-03-13,2020-03-31,wrong date (raw: 'E 2020.03 3')
+2-ocr,test_00374.jpg,2020-11-06,,no date read (text: 'CONA\n284 43 441 4= 2571 4TA\n8441314%85\n422 422 9 74AJETRE BQ')
+2-ocr,test_00376.jpg,2022-09-03,2022-03-03,wrong date (raw: '89418 95211 2022.03.03')
+2-ocr,test_00378.jpg,2021-05-28,2028-05-31,failed format check (read 2028-05-31)
+2-ocr,test_00379.jpg,2021-07-07,2007-07-31,failed format check (read 2007-07-31)
+2-ocr,test_00380.jpg,2022-11-14,2022-11-01,wrong date (raw: '2022.11.1')
+2-ocr,test_00381.jpg,2022-03-20,2022-03-31,wrong date (raw: '2022. 03 2')
+2-ocr,test_00383.jpg,2020-05-12,2020-05-01,wrong date (raw: '0-3I-+373 2020.05.1 2')
+2-ocr,test_00385.jpg,2021-12-17,,no date read (text: 'COLORED AND\nFRUIT FIAVORED TTH JUICE 5PAD SNAL\nGUMMYIWORMS\nY')
+2-ocr,test_00386.jpg,2021-02-21,,no date read (text: 'USE BY: DA CONSUMARE EITRO: TE VEN UIKEN TOT: BAST FCRE:\n21/')
+2-ocr,test_00390.jpg,2021-07-20,,no date read (text: 'ZIUATZ\n9+QIE\n4TIX XZQ\n21 HA 123 8728GIFL 925 YXKI 8333 0410 ')
+2-ocr,test_00392.jpg,2021-02-21,4748-04-30,failed format check (read 4748-04-30)
+2-ocr,test_00393.jpg,2021-11-22,2022-11-30,wrong date (raw: '2021 11.22 A')
+2-ocr,test_00394.jpg,2022-04-07,2022-04-30,wrong date (raw: '2022.04.57M71')
+2-ocr,test_00403.jpg,2022-01-06,2022-01-31,wrong date (raw: '2022.01.0')
+2-ocr,test_00407.jpg,2022-11-18,8069-01-31,failed format check (read 8069-01-31)
+2-ocr,test_00410.jpg,2024-01-29,2044-01-23,failed format check (read 2044-01-23)
+2-ocr,test_00411.jpg,2021-06-12,,"no date read (text: ""DY ' DIUME 70AM CCCU COL DUNNG XHIPMENI AND HANDLING SUND 0F"")"
+2-ocr,test_00412.jpg,2022-07-01,2024-04-30,wrong date (raw: '10I4. 24( 717M) 574 5 TA41')
+2-ocr,test_00413.jpg,2021-06-25,2021-06-26,"wrong date (raw: '26/06/2021 THIS FOOD ALSO PROCESSES AND WHEAT BE BELORE: 4,9')"
+2-ocr,test_00415.jpg,2023-01-04,2004-01-31,failed format check (read 2004-01-31)
+2-ocr,test_00416.jpg,2021-11-13,,no date read (text: '2 43V 2EE 18327 82Z02: F2 21 . 832 LOTTE 11 ARU 13 CRUNCHC H')
+2-ocr,test_00417.jpg,2021-11-26,2021-11-30,wrong date (raw: '82 !12 43241134 2021.11.262} XL')
+2-ocr,test_00419.jpg,2021-11-09,2009-11-30,failed format check (read 2009-11-30)
+2-ocr,test_00421.jpg,2021-09-13,2049-07-31,failed format check (read 2049-07-31)
+2-ocr,test_00422.jpg,2021-04-10,2044-01-31,failed format check (read 2044-01-31)
+2-ocr,test_00424.jpg,2022-11-04,,"no date read (text: ""1 3 N MOD#UW? [9 3 4 38 F % 8 IUU FO 1 2620 2# @ 8' 6 2 %N6 "")"
+2-ocr,test_00425.jpg,2021-09-28,2021-09-23,wrong date (raw: ') LTD 53 LAU AAIN UNLOUAATON NAAD LUNLUNE IETAO AED LL EAO A')
+2-ocr,test_00426.jpg,2021-04-10,2027-08-31,"wrong date (raw: '4IG8: C+3 23274 246/5 #208 489340 9# 23E443 [877 8.27%, 0822')"
+2-ocr,test_00429.jpg,2021-04-12,2424-02-04,failed format check (read 2424-02-04)
+2-ocr,test_00431.jpg,2022-08-28,2022-03-28,wrong date (raw: 'PRODUCT OF INDONESIA 28 03 2022 PX')
+2-ocr,test_00433.jpg,2021-02-18,2021-02-28,wrong date (raw: '2021.02.1824')
+2-ocr,test_00434.jpg,2021-03-01,2021-03-31,wrong date (raw: 'C@ UA4DN OTHER 2021.03.0 17FXL')
+2-ocr,test_00435.jpg,2022-01-17,2048-04-30,failed format check (read 2048-04-30)
+2-ocr,test_00437.jpg,2020-07-13,0073-05-31,failed format check (read 0073-05-31)
+2-ocr,test_00439.jpg,2021-10-20,2021-10-31,wrong date (raw: '2021. 10.. 20 THX')
+2-ocr,test_00441.jpg,2021-02-16,2021-02-28,wrong date (raw: '02.21')
+2-ocr,test_00442.jpg,2020-12-19,2020-08-08,"wrong date (raw: '8 8 2020.12,19243 1 IOU R')"
+2-ocr,test_00443.jpg,2021-10-28,2027-11-30,wrong date (raw: '74 8483150G 656 KCAL M20302 11.27 A')
+2-ocr,test_00445.jpg,2022-02-19,2022-02-28,wrong date (raw: '2022.02.197H1')
+2-ocr,test_00446.jpg,2021-10-04,2021-10-31,wrong date (raw: '42 2021.10.042HT #ABITEEE')
+2-ocr,test_00447.jpg,2022-03-05,2099-03-31,failed format check (read 2099-03-31)
+2-ocr,test_00451.jpg,2021-06-15,2015-06-30,failed format check (read 2015-06-30)
+2-ocr,test_00452.jpg,2020-08-09,2010-02-20,failed format check (read 2010-02-20)
+2-ocr,test_00456.jpg,2021-01-16,2021-08-31,"wrong date (raw: ""IER47P2 EWZ8 04Z8 983 WOLY '8 NEZ41 DNEZRL HJCWE1I8- 21* 604"")"
+2-ocr,test_00459.jpg,2021-12-13,2013-12-21,failed format check (read 2013-12-21)
+2-ocr,test_00461.jpg,2021-12-02,2020-12-31,"wrong date (raw: 'LCT: SIOTZT =II %9 ML X 9 83212 2021,12.02 2020.12.038 MXL 9')"
+2-ocr,test_00462.jpg,2021-12-02,2002-12-21,failed format check (read 2002-12-21)
+2-ocr,test_00470.jpg,2022-08-07,2022-08-31,wrong date (raw: '88 2022.08 07 T1XI')
+2-ocr,test_00481.jpg,2021-02-02,0224-02-29,failed format check (read 0224-02-29)
+2-ocr,test_00484.jpg,2021-07-10,,no date read (text: 'PEDCH CUCHEE GREENAESEE (ENCOCED <\nHELE& [003E( ! OKCAL)\n702')
+2-ocr,test_00485.jpg,2021-11-30,,no date read (text: '#E 3 TH 9E 8 8 FP GE 6 ] X II 0 03 17 08 D8 @E 5 EAB3 J4 8F ')
+2-ocr,test_00487.jpg,2021-09-15,2021-09-05,wrong date (raw: 'EXP 5 09 2021')
+2-ocr,test_00489.jpg,2021-02-16,2016-02-21,failed format check (read 2016-02-21)
+2-ocr,test_00498.jpg,2022-03-01,2001-03-31,failed format check (read 2001-03-31)
+2-ocr,test_00502.jpg,2022-01-11,2022-11-30,wrong date (raw: '22.01 11.22:19')
+2-ocr,test_00503.jpg,2021-04-22,2021-04-30,wrong date (raw: '2021.04 22')
+2-ocr,test_00506.jpg,2021-06-30,2024-03-31,"wrong date (raw: ""'03/24 9 8T/2 HAT * JOH 243432 %8241. OTHER"")"
+2-ocr,test_00507.jpg,2021-07-11,2021-07-31,wrong date (raw: '2021.07.44')
+2-ocr,test_00512.jpg,2021-10-31,,no date read (text: 'ETE A\n10 2021 13.42\nLOI0276 141000')
+2-ocr,test_00513.jpg,2021-09-20,2020-08-31,"wrong date (raw: '2021,08.20 }1')"
+2-ocr,test_00514.jpg,2021-02-16,,no date read (text: '2 BO DK 1 { 1 E E 0 2 D4! T0 202.67808 8 0 0823 6 82 2 E 9\n#')
+2-ocr,test_00517.jpg,2021-02-09,2009-02-28,failed format check (read 2009-02-28)
+2-ocr,test_00519.jpg,2021-09-17,,no date read (text: 'PALD@ 4488718 25 SINCE 1986 3*19\nXE42} 17)IRT] F2\nN1201 TILI')
+2-ocr,test_00521.jpg,2021-10-10,2024-10-31,"wrong date (raw: '10,10.24')"
+2-ocr,test_00522.jpg,2021-09-18,2001-04-30,failed format check (read 2001-04-30)
+2-ocr,test_00524.jpg,2021-04-18,2001-07-31,failed format check (read 2001-07-31)
+2-ocr,test_00526.jpg,2021-11-11,,no date read (text: 'GZH ROLY POLY\nHAITAI 99P\nROLY POLY\n3424 4222 Z9K4 40121.\n202')
+2-ocr,test_00528.jpg,2021-03-03,,"no date read (text: '22 42! (T) @ALUCN MOFII IZE LD NA HNIE IESY 98,281 054G5 227')"
+2-ocr,test_00529.jpg,2021-06-20,2021-06-30,wrong date (raw: '20 _ 06 - 21')
+2-ocr,test_00533.jpg,2021-03-18,,no date read (text: '51\n46\n202_1R_AIN @ 0 341? 1 J 5 1 1 0 [ KA HBK 60] 1 8 02 E ')
+2-ocr,test_00536.jpg,2021-07-08,,no date read (text: 'BRTE\nNET WEIGHT 125G\nEIRTAPR (=RPATT)\n2021 07 08 8\n8')
+2-ocr,test_00538.jpg,2021-06-07,,no date read (text: 'T\n# F 0 OF 6 I0 58 D 9 3 53 HIO WL 57 13 EB 82/537 048 0 MU ')
+2-ocr,test_00541.jpg,2021-06-28,2028-06-30,failed format check (read 2028-06-30)
+2-ocr,test_00542.jpg,2021-10-21,2022-10-02,wrong date (raw: 'EUN IFID 3 2 OCT.22.2020 OCT.21.2021 SARAN PERJIN')
+2-ocr,test_00543.jpg,2021-05-22,2021-02-28,"wrong date (raw: ""BESF EX N{ %2.21 PG' I3,4J2*2 51"")"
+2-ocr,test_00545.jpg,2022-08-16,2016-08-31,failed format check (read 2016-08-31)
+2-ocr,test_00546.jpg,2021-07-19,2020-11-20,wrong date (raw: '61 % 20.11.20 1 MT')
+2-ocr,test_00547.jpg,2021-07-13,2010-01-31,failed format check (read 2010-01-31)
+2-ocr,test_00549.jpg,2022-11-05,2022-05-31,"wrong date (raw: 'BP; BP MIV, 05 /22:')"
+2-ocr,test_00550.jpg,2025-10-12,,no date read (text: '0483*250 9428922 NEG 015315 NEGZ ZIEI4A884 LEIZE5 4RI5 72/84')
+2-ocr,test_00551.jpg,2022-09-17,2022-09-30,"wrong date (raw: '2022.09,17')"
+2-ocr,test_00554.jpg,2021-08-18,,no date read (text: '2232\n21.08\n1009634\n84++8\nLOTI\nWA\n1')
+2-ocr,test_00556.jpg,2021-04-13,2021-04-30,wrong date (raw: '2021.04.43')
+2-ocr,test_00557.jpg,2021-07-20,2020-07-31,wrong date (raw: '2UZI. 07.20 2')
+2-ocr,test_00560.jpg,2021-08-11,2011-08-31,failed format check (read 2011-08-31)
+2-ocr,test_00562.jpg,2024-01-12,,no date read (text: '8 L 31 H 8] 3\n2\n1 1 1 2\n00M203\n1 2 { : 9 HAND PICKED 54QAO F')
+2-ocr,test_00566.jpg,2021-09-13,,no date read (text: 'EXP\n2021 09 18\n2 [ Y\n4')
+2-ocr,test_00567.jpg,2021-03-08,,no date read (text: '702\n3E1218 341+(9)\nANLZLIK}_(21J1)\n2240:-25~105 4322\n530123)')
+2-ocr,test_00568.jpg,2022-06-14,2014-06-30,failed format check (read 2014-06-30)
+2-ocr,test_00571.jpg,2022-01-29,2029-01-31,failed format check (read 2029-01-31)
+2-ocr,test_00576.jpg,2022-03-28,2022-03-31,wrong date (raw: '28*03/2022')
+2-ocr,test_00577.jpg,2021-04-04,,"no date read (text: '21 04 04571 UCA\nDJI LUAKA (C2, L 7307 , 1RJVEN32G UE/PIB 949')"
+2-ocr,test_00580.jpg,2021-03-30,,"no date read (text: '2021.,03.307471.3921,EE\nFRESH SANDWICH BREAD\nG0\nNEASL\nAUG;\nS')"
+2-ocr,test_00581.jpg,2021-10-16,2020-12-10,wrong date (raw: 'PRD :10.12.2020')
+2-ocr,test_00591.jpg,2023-03-03,2023-03-31,wrong date (raw: '2023. 03 03')
+2-ocr,test_00594.jpg,2023-07-01,2023-07-31,wrong date (raw: '01 07.2023 11214 (A) 2U')
+2-ocr,test_00596.jpg,2021-11-05,,no date read (text: '5 1681 JJNIS H 20220 11.057636 1 2 2 0 46')
+2-ocr,test_00597.jpg,2022-04-01,2001-04-30,failed format check (read 2001-04-30)
+2-ocr,test_00598.jpg,2021-07-28,7602-01-31,failed format check (read 7602-01-31)
+2-ocr,test_00599.jpg,2022-02-10,,no date read (text: '0 2 2 02 2 B %\n9 1 7 8\n1 3 1 1\n1\n1 8\n0 1 1 10 8\nEAT')
+2-ocr,test_00601.jpg,2021-06-10,2021-06-30,wrong date (raw: 'EXP DATE2021-06-40')
+2-ocr,test_00602.jpg,2021-05-27,2021-05-31,"wrong date (raw: 'TAJSVJE@ALT#MUOTATIBL EXP:2021.05,27 YPIDD')"
+2-ocr,test_00607.jpg,2021-09-08,2039-06-30,failed format check (read 2039-06-30)
+2-ocr,test_00609.jpg,2022-01-28,2021-09-30,"wrong date (raw: '37716248227224444 3472424224 8/271 ""OIZ8344, 3348.2454 E185C')"
+2-ocr,test_00612.jpg,2021-10-29,,no date read (text: 'DA\n581B UEO\nCRUAA OR OI\nDELIT#I TAVOU DEMCIOUSLY CTEEIN A= I')
+2-ocr,test_00613.jpg,2021-05-03,2003-05-01,failed format check (read 2003-05-01)
+2-ocr,test_00618.jpg,2023-10-02,,no date read (text: '0 SPODRAOODTC ANOS\nTDS $4T SN\nLES 0 META EE\n6 R0 NTE ECRENPE')
+2-ocr,test_00619.jpg,2023-07-31,2027-04-30,"wrong date (raw: ""98 SAL VEZZ CAN EBE 0C ANK 48 9042 287 T 24298404 2227847 '8"")"
+2-ocr,test_00620.jpg,2021-10-15,2015-10-31,failed format check (read 2015-10-31)
+2-ocr,test_00623.jpg,2021-08-06,2016-05-31,failed format check (read 2016-05-31)
+2-ocr,test_00624.jpg,2021-09-25,2021-09-02,"wrong date (raw: 'SMAR? PACKAGE 8 ""801117""104603\' 2021.09.2 NLXL')"
+2-ocr,test_00625.jpg,2022-01-31,2021-02-01,wrong date (raw: 'TE 84KER}15 MG 1G2%EFAEZ 5 %EE UG 48 PLEHIA 72 IRE 10 % EAXP')
+2-ocr,test_00627.jpg,2022-12-02,2041-02-28,failed format check (read 2041-02-28)
+2-ocr,test_00628.jpg,2022-12-04,2023-07-31,wrong date (raw: 'LOT N495 07.23')
+2-ocr,test_00629.jpg,2021-07-26,,"no date read (text: ""FODWELL 7 'H? 01A IX\nRPIZ 4238\nGI' PE JAM ( HANDY JAM\n42301 "")"
+2-ocr,test_00630.jpg,2022-05-05,2022-05-31,"wrong date (raw: 'EXP 105,05.2022')"
+2-ocr,test_00632.jpg,2021-10-21,,"no date read (text: '85712:\n2021,10,21747/(878)6}\nPEACOCK\n11301 91131 &2\nT*+2/1\nB')"
+2-ocr,test_00633.jpg,2021-10-07,,"no date read (text: '86 0 07 2257 7 31URORA8 ETJRUC OLOU 0.8 N ""RRULOBJZ4 30 \'OKU')"
+2-ocr,test_00634.jpg,2022-10-31,2022-10-19,wrong date (raw: '11.19')
+2-ocr,test_00637.jpg,2023-12-02,2023-12-31,wrong date (raw: 'OZ/DEC/2023 PRODUCT OFDU')
+2-ocr,test_00642.jpg,2020-09-01,2024-09-30,wrong date (raw: 'PE0AI 48 328 72484 #D0/ 9/24 4? #4 #4A0 484 #H2 21 82 ME(841')
+2-ocr,test_00645.jpg,2020-08-29,,no date read (text: 'PRETZEL CRACKERS\nAL\nLE 270829264 AUG 292020\n10:48\nNO\nGM\n(PRO')
+2-ocr,test_00646.jpg,2021-03-11,2021-03-14,wrong date (raw: '0E DATE:14. DATE: 14. 3.2021 3.2019')
+2-ocr,test_00649.jpg,2022-02-07,,"no date read (text: ""BBIFA\n'2000\nKAKAO SANDVIC KREMALI BISKUVI\nBBE 2022 02 07\nPN "")"
+2-ocr,test_00650.jpg,2021-10-20,,"no date read (text: 'EXP : 2021.40 , 20\nFRANZZI DALGOM 432441 4F3331 GREEN TEA CR')"
+2-ocr,test_00652.jpg,2021-09-01,,"no date read (text: 'A8412 SAMLIP 4I ANETLRY 30 41H 8WE81*18 4 ""2I5 LU IRIT T3 WI')"
+2-ocr,test_00653.jpg,2021-05-24,2024-05-31,wrong date (raw: 'USE BY MAY 24 21 N €')
+2-ocr,test_00654.jpg,2021-06-01,,no date read (text: 'KRAFT\n7I91712 29991\nMNE[Y H RE 0 D [ D\nHHEDDED VERMOHT TNLE ')
+2-ocr,test_00655.jpg,2021-06-05,,no date read (text: '71P1713 G9 9QPL\nTC MEXICAN STVLE\nFOUR ESE\nIMR PDED MONTEREY ')
+2-ocr,test_00658.jpg,2021-04-29,2029-04-30,failed format check (read 2029-04-30)
+2-ocr,test_00662.jpg,2021-06-01,2024-04-30,wrong date (raw: 'ITT A71 AZ4 - 24E14N (163 8334EO 344 (E2')
+2-ocr,test_00664.jpg,2022-09-29,,no date read (text: 'ETHICAL TEA\nPARTNERSHIP\nIMPROVING THE LIVES OF TEA\nWORKERS A')
+2-ocr,test_00665.jpg,2023-12-30,,no date read (text: '30/12 23\nCASA FONDATA EONE NEL 18\nCANNELLA\nSPECIALITA IALIAN')
+2-cascade,test_00470.jpg,2022-08-07,2022-08-31,wrong date (raw: '88 2022.08 07 T1XI')
+2-vlm,test_00624.jpg,2021-09-25,2021-03-25,wrong date (raw: '2021.01.26 01:33\n2021.03.25')
+2-cascade,test_00624.jpg,2021-09-25,2021-09-02,"wrong date (raw: 'SMAR? PACKAGE 8 ""801117""104603\' 2021.09.2 NLXL')"
+2-vlm,test_00518.jpg,2023-07-18,,no date read (text: '2023/07/18\nL02012')
+2-cascade,test_00634.jpg,2022-10-31,2022-10-19,wrong date (raw: '11.19')
+2-cascade,test_00020.jpg,2023-06-22,2023-06-30,"wrong date (raw: '22,06.2023')"
+2-vlm,test_00599.jpg,2022-02-10,,no date read (text: '10 02 2022 B1')
+2-cascade,test_00599.jpg,2022-02-10,,no date read (text: '0 2 2 02 2 B %\n9 1 7 8\n1 3 1 1\n1\n1 8\n0 1 1 10 8\nEAT')
+2-vlm,test_00450.jpg,2021-11-12,,no date read (text: '2021.11.12 19:22')
+2-vlm,test_00111.jpg,2022-07-07,,no date read (text: '2022.07.07 1 LOT 016850…')
+2-vlm,test_00160.jpg,2021-09-10,2021-10-09,wrong date (raw: '유통기한 2021년 10월 09일까지')
+2-vlm,test_00660.jpg,2021-07-02,,no date read (text: '11:37 L20184 2021/07/02')
+2-vlm,test_00133.jpg,2021-12-04,,no date read (text: '2021.12.04')
+2-vlm,test_00402.jpg,2022-07-19,,no date read (text: '2022.07.19')
+2-cascade,test_00282.jpg,2021-05-24,2024-05-31,wrong date (raw: 'C:15138 T:I1.09 2021 05.24')
+2-cascade,test_00190.jpg,2023-09-01,2023-09-30,wrong date (raw: '01 09 .2023')
+2-vlm,test_00051.jpg,2022-07-20,,no date read (text: '2022.07.20')
+2-cascade,test_00602.jpg,2021-05-27,2021-05-31,"wrong date (raw: 'TAJSVJE@ALT#MUOTATIBL EXP:2021.05,27 YPIDD')"
+2-cascade,test_00625.jpg,2022-01-31,2021-02-01,wrong date (raw: 'TE 84KER}15 MG 1G2%EFAEZ 5 %EE UG 48 PLEHIA 72 IRE 10 % EAXP')
+2-cascade,test_00307.jpg,2021-04-07,2021-04-30,wrong date (raw: '2021.04.07031')
+2-cascade,test_00542.jpg,2021-10-21,2022-10-02,wrong date (raw: 'EUN IFID 3 2 OCT.22.2020 OCT.21.2021 SARAN PERJIN')
+2-vlm,test_00607.jpg,2021-09-08,2021-09-09,wrong date (raw: 'BEST BEFORE 09.09.2021')
+2-cascade,test_00607.jpg,2021-09-08,2021-09-09,wrong date (raw: 'BEST BEFORE 09.09.2021')
+2-cascade,test_00345.jpg,2022-04-08,2020-10-08,wrong date (raw: '85 T BEFORE DATE: 98.04.2022 5201-282.20 0101510 39*18 10T9€')
+2-cascade,test_00549.jpg,2022-11-05,2022-05-31,"wrong date (raw: 'BP; BP MIV, 05 /22:')"
+2-vlm,test_00174.jpg,2021-08-23,,no date read (text: '')
+2-vlm,test_00382.jpg,2022-03-15,2022-08-15,wrong date (raw: 'EXP : 15/08/2022')
+2-cascade,test_00118.jpg,2022-12-21,2022-12-31,wrong date (raw: '2022 . 12.2103 PROSOT')
+2-vlm,test_00376.jpg,2022-09-03,2022-09-10,wrong date (raw: '2022.09.10')
+2-cascade,test_00376.jpg,2022-09-03,2022-03-03,wrong date (raw: '89418 95211 2022.03.03')
+2-vlm,test_00372.jpg,2020-12-10,,no date read (text: '2020.12.10 제조')
+2-cascade,test_00372.jpg,2020-12-10,,no date read (text: 'KFC\nKRC HI3\nMEKDZ3E 1:34')
+2-vlm,test_00089.jpg,2022-02-19,,no date read (text: '2022.02.19')
+2-cascade,test_00556.jpg,2021-04-13,2021-04-30,wrong date (raw: '2021.04.43')
+2-vlm,test_00039.jpg,2023-01-24,,no date read (text: '2023.01.24 09:06')
+2-cascade,test_00039.jpg,2023-01-24,2023-01-31,wrong date (raw: '2023.01 24 09806')
+2-vlm,test_00643.jpg,2021-08-13,2024-08-13,wrong date (raw: '13/08/2024')
+2-vlm,test_00018.jpg,2021-05-18,2021-06-18,wrong date (raw: 'EXP: 18/06/2021')
+2-cascade,test_00018.jpg,2021-05-18,2021-06-18,wrong date (raw: 'EXP: 18/06/2021')
+2-cascade,test_00123.jpg,2022-12-19,2022-12-31,wrong date (raw: '2022.12.191')

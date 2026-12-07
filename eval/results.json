@@ -375,7 +375,2365 @@
       "expected": "5701001475174",
       "got": "",
       "reason": "no barcode decoded"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00002.jpg",
+      "expected": "2021-11-11",
+      "got": "2001-11-30",
+      "reason": "failed format check (read 2001-11-30)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00006.jpg",
+      "expected": "2021-06-09",
+      "got": "2020-12-31",
+      "reason": "wrong date (raw: '2020.12 1073')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00007.jpg",
+      "expected": "2021-08-14",
+      "got": "",
+      "reason": "no date read (text: '202108.44\\nSAPETICE\\nUNTE: TLOHMEZ} =02}\\nS')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00008.jpg",
+      "expected": "2021-12-22",
+      "got": "",
+      "reason": "no date read (text: 'TIHC TD 138/282 [GED KQNCDHOBHOQUNPEANUTSPRUDUE MI DOVEBWGJ?')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00011.jpg",
+      "expected": "2022-04-30",
+      "got": "2059-03-31",
+      "reason": "failed format check (read 2059-03-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00014.jpg",
+      "expected": "2020-12-21",
+      "got": "2020-12-31",
+      "reason": "wrong date (raw: '2020.12')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00017.jpg",
+      "expected": "2022-01-20",
+      "got": "2022-01-31",
+      "reason": "wrong date (raw: 'GIVENET OTOLUIY 2022. 01,.20 OT01EHY (8843')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00018.jpg",
+      "expected": "2021-05-18",
+      "got": "",
+      "reason": "no date read (text: 'MFD IE1R2U9 D @\\nEXP:18/05/2021 B 02\\nA1\\nITG\\n3 882 47/82 NFC 4')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00020.jpg",
+      "expected": "2023-06-22",
+      "got": "2023-06-30",
+      "reason": "wrong date (raw: '22,06.2023')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00021.jpg",
+      "expected": "2021-03-18",
+      "got": "2018-03-21",
+      "reason": "failed format check (read 2018-03-21)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00023.jpg",
+      "expected": "2021-03-16",
+      "got": "2082-08-31",
+      "reason": "failed format check (read 2082-08-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00024.jpg",
+      "expected": "2021-03-13",
+      "got": "2013-03-31",
+      "reason": "failed format check (read 2013-03-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00026.jpg",
+      "expected": "2022-04-30",
+      "got": "2030-04-22",
+      "reason": "failed format check (read 2030-04-22)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00029.jpg",
+      "expected": "2021-03-28",
+      "got": "",
+      "reason": "no date read (text: '2021 HIPSWWFEHA 1\\n062 4 0 3 8 1 8 4 Q2 5\\nME')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00030.jpg",
+      "expected": "2021-05-05",
+      "got": "",
+      "reason": "no date read (text: '857122021.05\\n12\\nT71\\n2304 EXA #LZ ZCX %017 ELIQI\\n90/4GZA4C1.')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00035.jpg",
+      "expected": "2022-09-08",
+      "got": "2021-06-30",
+      "reason": "wrong date (raw: '06.21 L')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00036.jpg",
+      "expected": "2023-09-28",
+      "got": "2023-09-23",
+      "reason": "wrong date (raw: 'EXP 2023-09-23')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00037.jpg",
+      "expected": "2022-02-10",
+      "got": "2002-10-31",
+      "reason": "failed format check (read 2002-10-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00038.jpg",
+      "expected": "2021-01-27",
+      "got": "2038-02-28",
+      "reason": "failed format check (read 2038-02-28)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00039.jpg",
+      "expected": "2023-01-24",
+      "got": "2023-01-31",
+      "reason": "wrong date (raw: '2023.01 24 09806')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00042.jpg",
+      "expected": "2021-08-21",
+      "got": "2021-08-02",
+      "reason": "wrong date (raw: '2021.08.2')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00044.jpg",
+      "expected": "2022-01-06",
+      "got": "2022-01-31",
+      "reason": "wrong date (raw: '2022. 01, 06 DVAO}')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00045.jpg",
+      "expected": "2021-08-08",
+      "got": "2021-08-31",
+      "reason": "wrong date (raw: '#8J2 2021.08,08 JFGI')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00047.jpg",
+      "expected": "2022-03-09",
+      "got": "2019-03-02",
+      "reason": "wrong date (raw: '02.03.19 [AZI')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00057.jpg",
+      "expected": "2023-02-15",
+      "got": "2023-02-28",
+      "reason": "wrong date (raw: '2023.02.151')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00058.jpg",
+      "expected": "2022-12-13",
+      "got": "",
+      "reason": "no date read (text: 'NO BRAND\\nMADE FOR CONSUMER\\n221*13 43E1\\nMILKTEA(ORIGINAL)\\nEP*')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00071.jpg",
+      "expected": "2021-03-21",
+      "got": "",
+      "reason": "no date read (text: '3\\n7E8E425707244425343272422 1789(330 KCAL) 337202427434 2114')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00074.jpg",
+      "expected": "2021-04-02",
+      "got": "2002-04-21",
+      "reason": "failed format check (read 2002-04-21)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00075.jpg",
+      "expected": "2021-09-30",
+      "got": "2021-03-30",
+      "reason": "wrong date (raw: '30-03-2021 D4UDZ')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00076.jpg",
+      "expected": "2021-01-22",
+      "got": "2022-01-21",
+      "reason": "wrong date (raw: 'BES BEFORE: 21.01.22 920G 08.56 0210 209')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00078.jpg",
+      "expected": "2021-11-17",
+      "got": "2017-11-30",
+      "reason": "failed format check (read 2017-11-30)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00092.jpg",
+      "expected": "2020-02-18",
+      "got": "2018-02-28",
+      "reason": "failed format check (read 2018-02-28)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00093.jpg",
+      "expected": "2024-01-14",
+      "got": "2014-01-31",
+      "reason": "failed format check (read 2014-01-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00094.jpg",
+      "expected": "2021-11-17",
+      "got": "",
+      "reason": "no date read (text: 'HBEHL 7488 WGG 713 42133 3NH NAGO} 200 8 100 % 4332VH\\nIGRZG ')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00096.jpg",
+      "expected": "2021-01-07",
+      "got": "",
+      "reason": "no date read (text: \"Z@2L.0L.07\\n95J0 KIGZT\\n'AIL?? ~ 822 -\\n@NE? 38HE7E1_V\\nAIE32JF0\")"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00099.jpg",
+      "expected": "2023-09-17",
+      "got": "3023-09-17",
+      "reason": "failed format check (read 3023-09-17)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00102.jpg",
+      "expected": "2023-10-15",
+      "got": "2023-10-31",
+      "reason": "wrong date (raw: 'BB: 2023.10 15')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00106.jpg",
+      "expected": "2022-10-22",
+      "got": "",
+      "reason": "no date read (text: 'OLITALIA\\n{151 .42G4: 24/34017 (182 2)\"433 500ML(A, VZ)LJG %7')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00107.jpg",
+      "expected": "2022-10-12",
+      "got": "",
+      "reason": "no date read (text: '0 CONDWNENIO IIUFO EXEA DOEXTRA VERGINE DI OLVA VERCINE [ BI')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00110.jpg",
+      "expected": "2021-06-10",
+      "got": "",
+      "reason": "no date read (text: 'DE CECCO\\nSEMOLA DI RIMACINATA GRANO DURO\\nRICAVATA SAPIENTEME')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00112.jpg",
+      "expected": "2023-11-17",
+      "got": "2011-01-31",
+      "reason": "failed format check (read 2011-01-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00114.jpg",
+      "expected": "2022-01-17",
+      "got": "2022-01-31",
+      "reason": "wrong date (raw: '2022 .01. 1733')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00115.jpg",
+      "expected": "2021-07-11",
+      "got": "",
+      "reason": "no date read (text: '28\\n2\\nIER DE PREFERENCE AVANT LE HOUDBASTEOS HALTBAR BIS PRO:')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00116.jpg",
+      "expected": "2021-12-01",
+      "got": "2021-12-31",
+      "reason": "wrong date (raw: '2021.12.')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00118.jpg",
+      "expected": "2022-12-21",
+      "got": "2022-12-31",
+      "reason": "wrong date (raw: '2022 . 12.2103 PROSOT')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00122.jpg",
+      "expected": "2023-12-21",
+      "got": "2021-12-22",
+      "reason": "wrong date (raw: '22.12.21')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00123.jpg",
+      "expected": "2022-12-19",
+      "got": "2022-12-31",
+      "reason": "wrong date (raw: '2022.12.191')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00124.jpg",
+      "expected": "2021-06-22",
+      "got": "",
+      "reason": "no date read (text: \"2412*882 THE JVCE WORLD 'S TROPICANA BRAND NO:\\nOPICANA PURE]\")"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00125.jpg",
+      "expected": "2021-12-08",
+      "got": "2021-12-31",
+      "reason": "wrong date (raw: '2021. 12 .082H1')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00135.jpg",
+      "expected": "2022-11-30",
+      "got": "",
+      "reason": "no date read (text: 'CEAVERTEREL INEREDIENTE GOCOD 5721315 BWA\\nFIBRH 95 DAV. GESA')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00137.jpg",
+      "expected": "2021-11-24",
+      "got": "",
+      "reason": "no date read (text: '221\\nPEACOCK\\n2021.141.24111 EAL MI\\nCKOCOLA TF\\nCARAMEL _ TOFFE')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00139.jpg",
+      "expected": "2021-12-14",
+      "got": "2022-06-30",
+      "reason": "wrong date (raw: '0E2 OYAL FAMILY FOOD BME ENUII(H?UU 1103, 92HY, #B, KO/G;, 5')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00140.jpg",
+      "expected": "2022-01-24",
+      "got": "",
+      "reason": "no date read (text: '@D 2%712714 84838 JEE 26% 20220L.241 91224045% 01+LZIGTA 816')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00141.jpg",
+      "expected": "2021-07-01",
+      "got": "",
+      "reason": "no date read (text: 'CHOCOCHIP BROHHIE\\nEBF 9478763028 COOKIE :31418431')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00144.jpg",
+      "expected": "2021-03-25",
+      "got": "",
+      "reason": "no date read (text: \"21.0_ 'SWOAEB\\n0 1 2\")"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00158.jpg",
+      "expected": "2021-07-17",
+      "got": "",
+      "reason": "no date read (text: 'SUEETJELLY\\nPYJV 4QE944`\\n9H4Z2I243\\nHACCP 3 2 SWEER PRETX\\n0444')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00159.jpg",
+      "expected": "2021-10-29",
+      "got": "2058-08-31",
+      "reason": "failed format check (read 2058-08-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00164.jpg",
+      "expected": "2021-02-02",
+      "got": "",
+      "reason": "no date read (text: '202. 02 02\\n21.C642 2\\n48+21 {44I8112 2R3 7332\\n852 KATANA 71 0')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00165.jpg",
+      "expected": "2021-06-11",
+      "got": "2020-09-11",
+      "reason": "wrong date (raw: '11.09.2020')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00166.jpg",
+      "expected": "2021-03-15",
+      "got": "2021-03-31",
+      "reason": "wrong date (raw: \"'2021.03,15\")"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00170.jpg",
+      "expected": "2022-01-14",
+      "got": "2022-01-31",
+      "reason": "wrong date (raw: '2022.01.14151 HACCP')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00171.jpg",
+      "expected": "2021-07-23",
+      "got": "2021-07-31",
+      "reason": "wrong date (raw: '2021. 07 23')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00172.jpg",
+      "expected": "2021-06-06",
+      "got": "2006-06-01",
+      "reason": "failed format check (read 2006-06-01)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00173.jpg",
+      "expected": "2021-11-29",
+      "got": "",
+      "reason": "no date read (text: 'O~\\nWHIH 221713 [8484\\n01Z4013: %8T\\n743GT 5T4421 982141\\nE*7841')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00176.jpg",
+      "expected": "2022-02-02",
+      "got": "2022-02-04",
+      "reason": "wrong date (raw: '2022.02.04K')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00178.jpg",
+      "expected": "2022-06-04",
+      "got": "2022-08-04",
+      "reason": "wrong date (raw: 'IVAO _ 2022/08/04 3C423 193508 Y088241')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00179.jpg",
+      "expected": "2022-10-29",
+      "got": "",
+      "reason": "no date read (text: '9R RA4\\n[0K89 @84 04244,444,3244,14714 (I2 MOL= NIL, AIEYDZ( ')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00181.jpg",
+      "expected": "2022-01-20",
+      "got": "",
+      "reason": "no date read (text: \"23,\\n3\\nSKITTLES)\\nALEMON ALAVAY\\n8\\nRRAPE' HAVOVE VBERAS ) { HAV\")"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00182.jpg",
+      "expected": "2021-10-28",
+      "got": "2028-10-21",
+      "reason": "failed format check (read 2028-10-21)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00183.jpg",
+      "expected": "2022-01-11",
+      "got": "2011-01-22",
+      "reason": "failed format check (read 2011-01-22)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00184.jpg",
+      "expected": "2021-10-22",
+      "got": "2015-12-31",
+      "reason": "failed format check (read 2015-12-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00187.jpg",
+      "expected": "2022-11-20",
+      "got": "",
+      "reason": "no date read (text: 'IE 08 2 1 401319, 767003 5 E 42 TIO 40 RO +J 48 + ! 04 V 1 J')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00188.jpg",
+      "expected": "2021-12-15",
+      "got": "2021-12-31",
+      "reason": "wrong date (raw: '2021/12/45')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00189.jpg",
+      "expected": "2022-03-01",
+      "got": "",
+      "reason": "no date read (text: 'M(\\nMAATSCM2\\nDRCCR SNAE FARM 388 48210G 02 ATH [383 82\\nOT\\nTB\\n')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00190.jpg",
+      "expected": "2023-09-01",
+      "got": "2023-09-30",
+      "reason": "wrong date (raw: '01 09 .2023')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00192.jpg",
+      "expected": "2026-01-09",
+      "got": "2026-01-03",
+      "reason": "wrong date (raw: '20260103,')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00193.jpg",
+      "expected": "2022-12-30",
+      "got": "2022-12-31",
+      "reason": "wrong date (raw: '2022.12,30')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00194.jpg",
+      "expected": "2025-08-14",
+      "got": "2014-08-31",
+      "reason": "failed format check (read 2014-08-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00198.jpg",
+      "expected": "2022-06-11",
+      "got": "2050-02-28",
+      "reason": "failed format check (read 2050-02-28)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00199.jpg",
+      "expected": "2025-12-31",
+      "got": "2029-05-31",
+      "reason": "failed format check (read 2029-05-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00200.jpg",
+      "expected": "2021-10-28",
+      "got": "",
+      "reason": "no date read (text: '9\\n! 1 IZ L 095 E 28 10 21 ] ; 8 1 3 1 1 1 2\\n48\\n{ 3')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00206.jpg",
+      "expected": "2021-09-07",
+      "got": "",
+      "reason": "no date read (text: '1Y\\nALU NKO F 3H\\n0')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00208.jpg",
+      "expected": "2021-12-25",
+      "got": "2024-09-30",
+      "reason": "wrong date (raw: '9/24 44 % 42 2YA441Z| UZFLCT; 2 E4Z =2 W32 7134 42')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00209.jpg",
+      "expected": "2022-02-04",
+      "got": "2022-08-25",
+      "reason": "wrong date (raw: \"78 932 8 0 325 'JKOLWG 93835 X 25 8 2022.02. 041HE 79 E01 *I\")"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00211.jpg",
+      "expected": "2021-06-12",
+      "got": "2015-05-31",
+      "reason": "failed format check (read 2015-05-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00212.jpg",
+      "expected": "2021-06-05",
+      "got": "2048-05-31",
+      "reason": "failed format check (read 2048-05-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00215.jpg",
+      "expected": "2021-05-19",
+      "got": "",
+      "reason": "no date read (text: 'CONSUMIR COUESMS DERDE GRC8 TEN MINSTE PREREENREAIANTWVANIIV')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00216.jpg",
+      "expected": "2021-08-13",
+      "got": "2050-09-30",
+      "reason": "failed format check (read 2050-09-30)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00217.jpg",
+      "expected": "2023-08-31",
+      "got": "",
+      "reason": "no date read (text: 'PARTI NO: 0 7 8 6 9 0\\nSON KULL. TA 8 | 2 0 ? 3')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00218.jpg",
+      "expected": "2021-01-10",
+      "got": "2001-10-31",
+      "reason": "failed format check (read 2001-10-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00221.jpg",
+      "expected": "2022-11-12",
+      "got": "2012-11-30",
+      "reason": "failed format check (read 2012-11-30)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00224.jpg",
+      "expected": "2022-06-15",
+      "got": "2022-06-01",
+      "reason": "wrong date (raw: '01 LEE 2022.06.1 576XIFSJ')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00225.jpg",
+      "expected": "2022-02-20",
+      "got": "2020-11-21",
+      "reason": "wrong date (raw: 'MFG 21/11/2020 J231J')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00227.jpg",
+      "expected": "2022-01-31",
+      "got": "",
+      "reason": "no date read (text: 'M @AIS\\n91ALKIST\\n[\\nEXP:01 2022\\n6.1.207 4\\nSARAN PENYAJIAN')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00228.jpg",
+      "expected": "2020-10-19",
+      "got": "2020-10-01",
+      "reason": "wrong date (raw: '1 10 2020')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00230.jpg",
+      "expected": "2021-05-16",
+      "got": "2042-07-31",
+      "reason": "failed format check (read 2042-07-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00231.jpg",
+      "expected": "2022-09-10",
+      "got": "2022-09-30",
+      "reason": "wrong date (raw: '(EM1/ 2022.09,10')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00240.jpg",
+      "expected": "2021-10-11",
+      "got": "2021-10-31",
+      "reason": "wrong date (raw: '2021.10. {1')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00241.jpg",
+      "expected": "2024-05-31",
+      "got": "",
+      "reason": "no date read (text: 'COCAGNZ\\nSINCE 490S\\n130880\" PEO POIDS NET PESOEESCORRIDO POLD')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00242.jpg",
+      "expected": "2021-10-08",
+      "got": "2021-10-09",
+      "reason": "wrong date (raw: '825T: BY 2021-10-09')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00243.jpg",
+      "expected": "2021-09-15",
+      "got": "2021-04-15",
+      "reason": "wrong date (raw: 'IST BY 2021-04-15')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00251.jpg",
+      "expected": "2023-04-28",
+      "got": "2023-04-30",
+      "reason": "wrong date (raw: 'EXP.APR-23-2023')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00254.jpg",
+      "expected": "2021-03-18",
+      "got": "2021-03-31",
+      "reason": "wrong date (raw: '2021.03.181')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00255.jpg",
+      "expected": "2021-04-28",
+      "got": "2021-04-30",
+      "reason": "wrong date (raw: '83218.2021.04.287X/ 19.09')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00256.jpg",
+      "expected": "2021-12-27",
+      "got": "",
+      "reason": "no date read (text: '\" 50\\n11&\\n%OJZI 2218 \\'OILL 88 LET 2020_ 2021 32:2836*35 #4 27')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00258.jpg",
+      "expected": "2021-02-28",
+      "got": "2028-02-21",
+      "reason": "failed format check (read 2028-02-21)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00260.jpg",
+      "expected": "2023-01-13",
+      "got": "",
+      "reason": "no date read (text: '7990\\n\"F\\n25490 0DXKISW 98=AOXH SEMPIO LOTUS ROOT & BURDOCK 44')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00262.jpg",
+      "expected": "2023-01-20",
+      "got": "2023-01-31",
+      "reason": "wrong date (raw: '2023.01 20 0 0')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00264.jpg",
+      "expected": "2021-04-02",
+      "got": "2002-04-30",
+      "reason": "failed format check (read 2002-04-30)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00265.jpg",
+      "expected": "2021-06-28",
+      "got": "",
+      "reason": "no date read (text: 'ZOT 232 4 @5 KK5 MARR_3 9T913 224 2XIEL HSEQ 3*F2I MEE5 NLAZ')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00268.jpg",
+      "expected": "2021-11-19",
+      "got": "2019-11-30",
+      "reason": "wrong date (raw: 'AIIMARKET KXREU OK 2021,11.19-')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00273.jpg",
+      "expected": "2021-07-03",
+      "got": "",
+      "reason": "no date read (text: '03 JJUL 2021\\n81Z 05:50')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00277.jpg",
+      "expected": "2021-08-24",
+      "got": "",
+      "reason": "no date read (text: '8\\n3 5 1\\n2020 06 24\\n2021 08 24\\n4')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00278.jpg",
+      "expected": "2021-06-30",
+      "got": "",
+      "reason": "no date read (text: 'M\\nL 0 F 1\\nBEST BEFORE\\n2021 06 30\\nHBIBATE')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00280.jpg",
+      "expected": "2021-04-04",
+      "got": "",
+      "reason": "no date read (text: '21.04.D4H1 VCA:')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00282.jpg",
+      "expected": "2021-05-24",
+      "got": "2024-05-31",
+      "reason": "wrong date (raw: 'C:15138 T:I1.09 2021 05.24')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00287.jpg",
+      "expected": "2023-12-06",
+      "got": "2023-12-31",
+      "reason": "wrong date (raw: 'AIIMARKET JOODATRKETCOKR FOOD 8321@ : E!E718401. 2023.12,062')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00293.jpg",
+      "expected": "2021-08-15",
+      "got": "2021-02-15",
+      "reason": "wrong date (raw: '88712; 2021.02.15 )4T|')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00298.jpg",
+      "expected": "2023-06-02",
+      "got": "2071-09-30",
+      "reason": "failed format check (read 2071-09-30)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00299.jpg",
+      "expected": "2022-06-15",
+      "got": "",
+      "reason": "no date read (text: '\"ETBEFONE 20220665\\nJU20! 1842\\nEAGH UME SNOW THEN FARMERS PRO')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00301.jpg",
+      "expected": "2021-08-30",
+      "got": "2073-03-31",
+      "reason": "failed format check (read 2073-03-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00302.jpg",
+      "expected": "2023-03-02",
+      "got": "2023-03-31",
+      "reason": "wrong date (raw: '03/2023')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00303.jpg",
+      "expected": "2022-05-15",
+      "got": "",
+      "reason": "no date read (text: '1 2\\n81 83 81 0 2 I 1 H I H 9 1 EXP: 15.05..2022 DIA\\nHH 1 1 5')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00306.jpg",
+      "expected": "2021-02-25",
+      "got": "2021-02-28",
+      "reason": "wrong date (raw: '2021.02,25')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00307.jpg",
+      "expected": "2021-04-07",
+      "got": "2021-04-30",
+      "reason": "wrong date (raw: '2021.04.07031')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00312.jpg",
+      "expected": "2021-04-13",
+      "got": "2009-04-30",
+      "reason": "failed format check (read 2009-04-30)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00316.jpg",
+      "expected": "2022-01-04",
+      "got": "",
+      "reason": "no date read (text: '0238\\n624G249424432 URIL\\n1IZ4121 ENAATEEANN\\nD 80D\\n60A1 4A09IN')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00317.jpg",
+      "expected": "2021-07-15",
+      "got": "2021-07-31",
+      "reason": "wrong date (raw: '2021.07,15 A')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00318.jpg",
+      "expected": "2021-11-11",
+      "got": "2082-03-31",
+      "reason": "failed format check (read 2082-03-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00320.jpg",
+      "expected": "2024-02-13",
+      "got": "2013-02-28",
+      "reason": "failed format check (read 2013-02-28)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00321.jpg",
+      "expected": "2021-07-20",
+      "got": "2020-07-31",
+      "reason": "wrong date (raw: '2021 07.20')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00323.jpg",
+      "expected": "2022-01-01",
+      "got": "2022-01-31",
+      "reason": "wrong date (raw: '2022. 01. 0 1\"')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00324.jpg",
+      "expected": "2022-08-03",
+      "got": "",
+      "reason": "no date read (text: '2022 08 D3\\nJE JEAL ZAA U YA\\n81@1 @MLQ 7AG SDD 133420 101455')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00325.jpg",
+      "expected": "2020-07-22",
+      "got": "",
+      "reason": "no date read (text: 'J <\\nSLICED\\nALMOND\\nEVERY DAY WITH FRESH NUT\\nFOR OUR FAMILY!\\n2')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00326.jpg",
+      "expected": "2023-03-31",
+      "got": "",
+      "reason": "no date read (text: '16U-737-7926\\n{330ZS.9A73023 B 085IM01\\n1\\nCUSTOWGL \"WIVT_GTO.C')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00327.jpg",
+      "expected": "2021-05-19",
+      "got": "2019-05-31",
+      "reason": "wrong date (raw: '2021 05.19WT1')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00329.jpg",
+      "expected": "2022-11-14",
+      "got": "2011-04-30",
+      "reason": "failed format check (read 2011-04-30)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00334.jpg",
+      "expected": "2021-04-24",
+      "got": "2019-10-24",
+      "reason": "wrong date (raw: 'BEST BEFORE FG 24 OCT 2019 24 APR 2021 0 C % 995D WMMH ICNOA')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00337.jpg",
+      "expected": "2021-09-11",
+      "got": "",
+      "reason": "no date read (text: 'CRUNOY 56\\n0E 18335 BALD\\nNUSE\\nWERDNOA\\nLEIOLAND DE-OKO-001 E40')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00338.jpg",
+      "expected": "2021-09-12",
+      "got": "2021-09-02",
+      "reason": "wrong date (raw: '4 2.09.2021')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00339.jpg",
+      "expected": "2021-06-13",
+      "got": "1391-06-30",
+      "reason": "failed format check (read 1391-06-30)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00340.jpg",
+      "expected": "2021-05-17",
+      "got": "2024-05-17",
+      "reason": "wrong date (raw: '2024.05.17')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00343.jpg",
+      "expected": "2022-09-27",
+      "got": "2027-09-30",
+      "reason": "wrong date (raw: '2022 09. 27')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00344.jpg",
+      "expected": "2022-06-30",
+      "got": "2049-05-31",
+      "reason": "failed format check (read 2049-05-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00345.jpg",
+      "expected": "2022-04-08",
+      "got": "2020-10-08",
+      "reason": "wrong date (raw: '85 T BEFORE DATE: 98.04.2022 5201-282.20 0101510 39*18 10T9€')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00349.jpg",
+      "expected": "2021-11-11",
+      "got": "2011-11-21",
+      "reason": "failed format check (read 2011-11-21)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00350.jpg",
+      "expected": "2021-03-24",
+      "got": "2021-03-31",
+      "reason": "wrong date (raw: '2021.03.241111')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00351.jpg",
+      "expected": "2021-10-31",
+      "got": "",
+      "reason": "no date read (text: 'IER\\nWC> J1Z /043158/043 60 JE2 18C0 ( UIUENA WUNIPOS SPI (SA')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00363.jpg",
+      "expected": "2021-11-03",
+      "got": "2003-11-21",
+      "reason": "failed format check (read 2003-11-21)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00364.jpg",
+      "expected": "2020-05-28",
+      "got": "",
+      "reason": "no date read (text: \"NORIEEIUS\\n01X8:?\\nWILD FLOWOR HONE)\\n45494.33 V93 300G '92% # \")"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00365.jpg",
+      "expected": "2021-02-28",
+      "got": "2028-02-29",
+      "reason": "failed format check (read 2028-02-29)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00368.jpg",
+      "expected": "2021-01-02",
+      "got": "2023-02-28",
+      "reason": "wrong date (raw: '2021,01.02 B 02.23 ?938')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00369.jpg",
+      "expected": "2022-07-27",
+      "got": "",
+      "reason": "no date read (text: \"251009\\n483 BLACK PEPPER POWDER\\n#-W008CR1\\n450 G\\n@9 '932 V2UPW\")"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00370.jpg",
+      "expected": "2021-10-08",
+      "got": "",
+      "reason": "no date read (text: '118W3\\n182450954\\n115\\n#IAY\\n4UT 93903\\n1049 132HE867\\nKIP \"813W22')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00372.jpg",
+      "expected": "2020-12-10",
+      "got": "",
+      "reason": "no date read (text: 'KFC\\nKRC HI3\\nMEKDZ3E 1:34')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00373.jpg",
+      "expected": "2020-03-13",
+      "got": "2020-03-31",
+      "reason": "wrong date (raw: 'E 2020.03 3')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00374.jpg",
+      "expected": "2020-11-06",
+      "got": "",
+      "reason": "no date read (text: 'CONA\\n284 43 441 4= 2571 4TA\\n8441314%85\\n422 422 9 74AJETRE BQ')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00376.jpg",
+      "expected": "2022-09-03",
+      "got": "2022-03-03",
+      "reason": "wrong date (raw: '89418 95211 2022.03.03')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00378.jpg",
+      "expected": "2021-05-28",
+      "got": "2028-05-31",
+      "reason": "failed format check (read 2028-05-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00379.jpg",
+      "expected": "2021-07-07",
+      "got": "2007-07-31",
+      "reason": "failed format check (read 2007-07-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00380.jpg",
+      "expected": "2022-11-14",
+      "got": "2022-11-01",
+      "reason": "wrong date (raw: '2022.11.1')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00381.jpg",
+      "expected": "2022-03-20",
+      "got": "2022-03-31",
+      "reason": "wrong date (raw: '2022. 03 2')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00383.jpg",
+      "expected": "2020-05-12",
+      "got": "2020-05-01",
+      "reason": "wrong date (raw: '0-3I-+373 2020.05.1 2')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00385.jpg",
+      "expected": "2021-12-17",
+      "got": "",
+      "reason": "no date read (text: 'COLORED AND\\nFRUIT FIAVORED TTH JUICE 5PAD SNAL\\nGUMMYIWORMS\\nY')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00386.jpg",
+      "expected": "2021-02-21",
+      "got": "",
+      "reason": "no date read (text: 'USE BY: DA CONSUMARE EITRO: TE VEN UIKEN TOT: BAST FCRE:\\n21/')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00390.jpg",
+      "expected": "2021-07-20",
+      "got": "",
+      "reason": "no date read (text: 'ZIUATZ\\n9+QIE\\n4TIX XZQ\\n21 HA 123 8728GIFL 925 YXKI 8333 0410 ')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00392.jpg",
+      "expected": "2021-02-21",
+      "got": "4748-04-30",
+      "reason": "failed format check (read 4748-04-30)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00393.jpg",
+      "expected": "2021-11-22",
+      "got": "2022-11-30",
+      "reason": "wrong date (raw: '2021 11.22 A')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00394.jpg",
+      "expected": "2022-04-07",
+      "got": "2022-04-30",
+      "reason": "wrong date (raw: '2022.04.57M71')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00403.jpg",
+      "expected": "2022-01-06",
+      "got": "2022-01-31",
+      "reason": "wrong date (raw: '2022.01.0')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00407.jpg",
+      "expected": "2022-11-18",
+      "got": "8069-01-31",
+      "reason": "failed format check (read 8069-01-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00410.jpg",
+      "expected": "2024-01-29",
+      "got": "2044-01-23",
+      "reason": "failed format check (read 2044-01-23)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00411.jpg",
+      "expected": "2021-06-12",
+      "got": "",
+      "reason": "no date read (text: \"DY ' DIUME 70AM CCCU COL DUNNG XHIPMENI AND HANDLING SUND 0F\")"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00412.jpg",
+      "expected": "2022-07-01",
+      "got": "2024-04-30",
+      "reason": "wrong date (raw: '10I4. 24( 717M) 574 5 TA41')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00413.jpg",
+      "expected": "2021-06-25",
+      "got": "2021-06-26",
+      "reason": "wrong date (raw: '26/06/2021 THIS FOOD ALSO PROCESSES AND WHEAT BE BELORE: 4,9')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00415.jpg",
+      "expected": "2023-01-04",
+      "got": "2004-01-31",
+      "reason": "failed format check (read 2004-01-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00416.jpg",
+      "expected": "2021-11-13",
+      "got": "",
+      "reason": "no date read (text: '2 43V 2EE 18327 82Z02: F2 21 . 832 LOTTE 11 ARU 13 CRUNCHC H')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00417.jpg",
+      "expected": "2021-11-26",
+      "got": "2021-11-30",
+      "reason": "wrong date (raw: '82 !12 43241134 2021.11.262} XL')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00419.jpg",
+      "expected": "2021-11-09",
+      "got": "2009-11-30",
+      "reason": "failed format check (read 2009-11-30)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00421.jpg",
+      "expected": "2021-09-13",
+      "got": "2049-07-31",
+      "reason": "failed format check (read 2049-07-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00422.jpg",
+      "expected": "2021-04-10",
+      "got": "2044-01-31",
+      "reason": "failed format check (read 2044-01-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00424.jpg",
+      "expected": "2022-11-04",
+      "got": "",
+      "reason": "no date read (text: \"1 3 N MOD#UW? [9 3 4 38 F % 8 IUU FO 1 2620 2# @ 8' 6 2 %N6 \")"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00425.jpg",
+      "expected": "2021-09-28",
+      "got": "2021-09-23",
+      "reason": "wrong date (raw: ') LTD 53 LAU AAIN UNLOUAATON NAAD LUNLUNE IETAO AED LL EAO A')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00426.jpg",
+      "expected": "2021-04-10",
+      "got": "2027-08-31",
+      "reason": "wrong date (raw: '4IG8: C+3 23274 246/5 #208 489340 9# 23E443 [877 8.27%, 0822')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00429.jpg",
+      "expected": "2021-04-12",
+      "got": "2424-02-04",
+      "reason": "failed format check (read 2424-02-04)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00431.jpg",
+      "expected": "2022-08-28",
+      "got": "2022-03-28",
+      "reason": "wrong date (raw: 'PRODUCT OF INDONESIA 28 03 2022 PX')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00433.jpg",
+      "expected": "2021-02-18",
+      "got": "2021-02-28",
+      "reason": "wrong date (raw: '2021.02.1824')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00434.jpg",
+      "expected": "2021-03-01",
+      "got": "2021-03-31",
+      "reason": "wrong date (raw: 'C@ UA4DN OTHER 2021.03.0 17FXL')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00435.jpg",
+      "expected": "2022-01-17",
+      "got": "2048-04-30",
+      "reason": "failed format check (read 2048-04-30)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00437.jpg",
+      "expected": "2020-07-13",
+      "got": "0073-05-31",
+      "reason": "failed format check (read 0073-05-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00439.jpg",
+      "expected": "2021-10-20",
+      "got": "2021-10-31",
+      "reason": "wrong date (raw: '2021. 10.. 20 THX')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00441.jpg",
+      "expected": "2021-02-16",
+      "got": "2021-02-28",
+      "reason": "wrong date (raw: '02.21')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00442.jpg",
+      "expected": "2020-12-19",
+      "got": "2020-08-08",
+      "reason": "wrong date (raw: '8 8 2020.12,19243 1 IOU R')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00443.jpg",
+      "expected": "2021-10-28",
+      "got": "2027-11-30",
+      "reason": "wrong date (raw: '74 8483150G 656 KCAL M20302 11.27 A')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00445.jpg",
+      "expected": "2022-02-19",
+      "got": "2022-02-28",
+      "reason": "wrong date (raw: '2022.02.197H1')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00446.jpg",
+      "expected": "2021-10-04",
+      "got": "2021-10-31",
+      "reason": "wrong date (raw: '42 2021.10.042HT #ABITEEE')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00447.jpg",
+      "expected": "2022-03-05",
+      "got": "2099-03-31",
+      "reason": "failed format check (read 2099-03-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00451.jpg",
+      "expected": "2021-06-15",
+      "got": "2015-06-30",
+      "reason": "failed format check (read 2015-06-30)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00452.jpg",
+      "expected": "2020-08-09",
+      "got": "2010-02-20",
+      "reason": "failed format check (read 2010-02-20)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00456.jpg",
+      "expected": "2021-01-16",
+      "got": "2021-08-31",
+      "reason": "wrong date (raw: \"IER47P2 EWZ8 04Z8 983 WOLY '8 NEZ41 DNEZRL HJCWE1I8- 21* 604\")"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00459.jpg",
+      "expected": "2021-12-13",
+      "got": "2013-12-21",
+      "reason": "failed format check (read 2013-12-21)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00461.jpg",
+      "expected": "2021-12-02",
+      "got": "2020-12-31",
+      "reason": "wrong date (raw: 'LCT: SIOTZT =II %9 ML X 9 83212 2021,12.02 2020.12.038 MXL 9')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00462.jpg",
+      "expected": "2021-12-02",
+      "got": "2002-12-21",
+      "reason": "failed format check (read 2002-12-21)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00470.jpg",
+      "expected": "2022-08-07",
+      "got": "2022-08-31",
+      "reason": "wrong date (raw: '88 2022.08 07 T1XI')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00481.jpg",
+      "expected": "2021-02-02",
+      "got": "0224-02-29",
+      "reason": "failed format check (read 0224-02-29)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00484.jpg",
+      "expected": "2021-07-10",
+      "got": "",
+      "reason": "no date read (text: 'PEDCH CUCHEE GREENAESEE (ENCOCED <\\nHELE& [003E( ! OKCAL)\\n702')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00485.jpg",
+      "expected": "2021-11-30",
+      "got": "",
+      "reason": "no date read (text: '#E 3 TH 9E 8 8 FP GE 6 ] X II 0 03 17 08 D8 @E 5 EAB3 J4 8F ')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00487.jpg",
+      "expected": "2021-09-15",
+      "got": "2021-09-05",
+      "reason": "wrong date (raw: 'EXP 5 09 2021')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00489.jpg",
+      "expected": "2021-02-16",
+      "got": "2016-02-21",
+      "reason": "failed format check (read 2016-02-21)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00498.jpg",
+      "expected": "2022-03-01",
+      "got": "2001-03-31",
+      "reason": "failed format check (read 2001-03-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00502.jpg",
+      "expected": "2022-01-11",
+      "got": "2022-11-30",
+      "reason": "wrong date (raw: '22.01 11.22:19')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00503.jpg",
+      "expected": "2021-04-22",
+      "got": "2021-04-30",
+      "reason": "wrong date (raw: '2021.04 22')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00506.jpg",
+      "expected": "2021-06-30",
+      "got": "2024-03-31",
+      "reason": "wrong date (raw: \"'03/24 9 8T/2 HAT * JOH 243432 %8241. OTHER\")"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00507.jpg",
+      "expected": "2021-07-11",
+      "got": "2021-07-31",
+      "reason": "wrong date (raw: '2021.07.44')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00512.jpg",
+      "expected": "2021-10-31",
+      "got": "",
+      "reason": "no date read (text: 'ETE A\\n10 2021 13.42\\nLOI0276 141000')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00513.jpg",
+      "expected": "2021-09-20",
+      "got": "2020-08-31",
+      "reason": "wrong date (raw: '2021,08.20 }1')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00514.jpg",
+      "expected": "2021-02-16",
+      "got": "",
+      "reason": "no date read (text: '2 BO DK 1 { 1 E E 0 2 D4! T0 202.67808 8 0 0823 6 82 2 E 9\\n#')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00517.jpg",
+      "expected": "2021-02-09",
+      "got": "2009-02-28",
+      "reason": "failed format check (read 2009-02-28)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00519.jpg",
+      "expected": "2021-09-17",
+      "got": "",
+      "reason": "no date read (text: 'PALD@ 4488718 25 SINCE 1986 3*19\\nXE42} 17)IRT] F2\\nN1201 TILI')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00521.jpg",
+      "expected": "2021-10-10",
+      "got": "2024-10-31",
+      "reason": "wrong date (raw: '10,10.24')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00522.jpg",
+      "expected": "2021-09-18",
+      "got": "2001-04-30",
+      "reason": "failed format check (read 2001-04-30)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00524.jpg",
+      "expected": "2021-04-18",
+      "got": "2001-07-31",
+      "reason": "failed format check (read 2001-07-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00526.jpg",
+      "expected": "2021-11-11",
+      "got": "",
+      "reason": "no date read (text: 'GZH ROLY POLY\\nHAITAI 99P\\nROLY POLY\\n3424 4222 Z9K4 40121.\\n202')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00528.jpg",
+      "expected": "2021-03-03",
+      "got": "",
+      "reason": "no date read (text: '22 42! (T) @ALUCN MOFII IZE LD NA HNIE IESY 98,281 054G5 227')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00529.jpg",
+      "expected": "2021-06-20",
+      "got": "2021-06-30",
+      "reason": "wrong date (raw: '20 _ 06 - 21')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00533.jpg",
+      "expected": "2021-03-18",
+      "got": "",
+      "reason": "no date read (text: '51\\n46\\n202_1R_AIN @ 0 341? 1 J 5 1 1 0 [ KA HBK 60] 1 8 02 E ')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00536.jpg",
+      "expected": "2021-07-08",
+      "got": "",
+      "reason": "no date read (text: 'BRTE\\nNET WEIGHT 125G\\nEIRTAPR (=RPATT)\\n2021 07 08 8\\n8')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00538.jpg",
+      "expected": "2021-06-07",
+      "got": "",
+      "reason": "no date read (text: 'T\\n# F 0 OF 6 I0 58 D 9 3 53 HIO WL 57 13 EB 82/537 048 0 MU ')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00541.jpg",
+      "expected": "2021-06-28",
+      "got": "2028-06-30",
+      "reason": "failed format check (read 2028-06-30)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00542.jpg",
+      "expected": "2021-10-21",
+      "got": "2022-10-02",
+      "reason": "wrong date (raw: 'EUN IFID 3 2 OCT.22.2020 OCT.21.2021 SARAN PERJIN')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00543.jpg",
+      "expected": "2021-05-22",
+      "got": "2021-02-28",
+      "reason": "wrong date (raw: \"BESF EX N{ %2.21 PG' I3,4J2*2 51\")"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00545.jpg",
+      "expected": "2022-08-16",
+      "got": "2016-08-31",
+      "reason": "failed format check (read 2016-08-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00546.jpg",
+      "expected": "2021-07-19",
+      "got": "2020-11-20",
+      "reason": "wrong date (raw: '61 % 20.11.20 1 MT')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00547.jpg",
+      "expected": "2021-07-13",
+      "got": "2010-01-31",
+      "reason": "failed format check (read 2010-01-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00549.jpg",
+      "expected": "2022-11-05",
+      "got": "2022-05-31",
+      "reason": "wrong date (raw: 'BP; BP MIV, 05 /22:')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00550.jpg",
+      "expected": "2025-10-12",
+      "got": "",
+      "reason": "no date read (text: '0483*250 9428922 NEG 015315 NEGZ ZIEI4A884 LEIZE5 4RI5 72/84')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00551.jpg",
+      "expected": "2022-09-17",
+      "got": "2022-09-30",
+      "reason": "wrong date (raw: '2022.09,17')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00554.jpg",
+      "expected": "2021-08-18",
+      "got": "",
+      "reason": "no date read (text: '2232\\n21.08\\n1009634\\n84++8\\nLOTI\\nWA\\n1')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00556.jpg",
+      "expected": "2021-04-13",
+      "got": "2021-04-30",
+      "reason": "wrong date (raw: '2021.04.43')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00557.jpg",
+      "expected": "2021-07-20",
+      "got": "2020-07-31",
+      "reason": "wrong date (raw: '2UZI. 07.20 2')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00560.jpg",
+      "expected": "2021-08-11",
+      "got": "2011-08-31",
+      "reason": "failed format check (read 2011-08-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00562.jpg",
+      "expected": "2024-01-12",
+      "got": "",
+      "reason": "no date read (text: '8 L 31 H 8] 3\\n2\\n1 1 1 2\\n00M203\\n1 2 { : 9 HAND PICKED 54QAO F')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00566.jpg",
+      "expected": "2021-09-13",
+      "got": "",
+      "reason": "no date read (text: 'EXP\\n2021 09 18\\n2 [ Y\\n4')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00567.jpg",
+      "expected": "2021-03-08",
+      "got": "",
+      "reason": "no date read (text: '702\\n3E1218 341+(9)\\nANLZLIK}_(21J1)\\n2240:-25~105 4322\\n530123)')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00568.jpg",
+      "expected": "2022-06-14",
+      "got": "2014-06-30",
+      "reason": "failed format check (read 2014-06-30)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00571.jpg",
+      "expected": "2022-01-29",
+      "got": "2029-01-31",
+      "reason": "failed format check (read 2029-01-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00576.jpg",
+      "expected": "2022-03-28",
+      "got": "2022-03-31",
+      "reason": "wrong date (raw: '28*03/2022')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00577.jpg",
+      "expected": "2021-04-04",
+      "got": "",
+      "reason": "no date read (text: '21 04 04571 UCA\\nDJI LUAKA (C2, L 7307 , 1RJVEN32G UE/PIB 949')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00580.jpg",
+      "expected": "2021-03-30",
+      "got": "",
+      "reason": "no date read (text: '2021.,03.307471.3921,EE\\nFRESH SANDWICH BREAD\\nG0\\nNEASL\\nAUG;\\nS')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00581.jpg",
+      "expected": "2021-10-16",
+      "got": "2020-12-10",
+      "reason": "wrong date (raw: 'PRD :10.12.2020')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00591.jpg",
+      "expected": "2023-03-03",
+      "got": "2023-03-31",
+      "reason": "wrong date (raw: '2023. 03 03')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00594.jpg",
+      "expected": "2023-07-01",
+      "got": "2023-07-31",
+      "reason": "wrong date (raw: '01 07.2023 11214 (A) 2U')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00596.jpg",
+      "expected": "2021-11-05",
+      "got": "",
+      "reason": "no date read (text: '5 1681 JJNIS H 20220 11.057636 1 2 2 0 46')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00597.jpg",
+      "expected": "2022-04-01",
+      "got": "2001-04-30",
+      "reason": "failed format check (read 2001-04-30)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00598.jpg",
+      "expected": "2021-07-28",
+      "got": "7602-01-31",
+      "reason": "failed format check (read 7602-01-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00599.jpg",
+      "expected": "2022-02-10",
+      "got": "",
+      "reason": "no date read (text: '0 2 2 02 2 B %\\n9 1 7 8\\n1 3 1 1\\n1\\n1 8\\n0 1 1 10 8\\nEAT')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00601.jpg",
+      "expected": "2021-06-10",
+      "got": "2021-06-30",
+      "reason": "wrong date (raw: 'EXP DATE2021-06-40')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00602.jpg",
+      "expected": "2021-05-27",
+      "got": "2021-05-31",
+      "reason": "wrong date (raw: 'TAJSVJE@ALT#MUOTATIBL EXP:2021.05,27 YPIDD')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00607.jpg",
+      "expected": "2021-09-08",
+      "got": "2039-06-30",
+      "reason": "failed format check (read 2039-06-30)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00609.jpg",
+      "expected": "2022-01-28",
+      "got": "2021-09-30",
+      "reason": "wrong date (raw: '37716248227224444 3472424224 8/271 \"OIZ8344, 3348.2454 E185C')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00612.jpg",
+      "expected": "2021-10-29",
+      "got": "",
+      "reason": "no date read (text: 'DA\\n581B UEO\\nCRUAA OR OI\\nDELIT#I TAVOU DEMCIOUSLY CTEEIN A= I')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00613.jpg",
+      "expected": "2021-05-03",
+      "got": "2003-05-01",
+      "reason": "failed format check (read 2003-05-01)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00618.jpg",
+      "expected": "2023-10-02",
+      "got": "",
+      "reason": "no date read (text: '0 SPODRAOODTC ANOS\\nTDS $4T SN\\nLES 0 META EE\\n6 R0 NTE ECRENPE')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00619.jpg",
+      "expected": "2023-07-31",
+      "got": "2027-04-30",
+      "reason": "wrong date (raw: \"98 SAL VEZZ CAN EBE 0C ANK 48 9042 287 T 24298404 2227847 '8\")"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00620.jpg",
+      "expected": "2021-10-15",
+      "got": "2015-10-31",
+      "reason": "failed format check (read 2015-10-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00623.jpg",
+      "expected": "2021-08-06",
+      "got": "2016-05-31",
+      "reason": "failed format check (read 2016-05-31)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00624.jpg",
+      "expected": "2021-09-25",
+      "got": "2021-09-02",
+      "reason": "wrong date (raw: 'SMAR? PACKAGE 8 \"801117\"104603\\' 2021.09.2 NLXL')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00625.jpg",
+      "expected": "2022-01-31",
+      "got": "2021-02-01",
+      "reason": "wrong date (raw: 'TE 84KER}15 MG 1G2%EFAEZ 5 %EE UG 48 PLEHIA 72 IRE 10 % EAXP')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00627.jpg",
+      "expected": "2022-12-02",
+      "got": "2041-02-28",
+      "reason": "failed format check (read 2041-02-28)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00628.jpg",
+      "expected": "2022-12-04",
+      "got": "2023-07-31",
+      "reason": "wrong date (raw: 'LOT N495 07.23')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00629.jpg",
+      "expected": "2021-07-26",
+      "got": "",
+      "reason": "no date read (text: \"FODWELL 7 'H? 01A IX\\nRPIZ 4238\\nGI' PE JAM ( HANDY JAM\\n42301 \")"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00630.jpg",
+      "expected": "2022-05-05",
+      "got": "2022-05-31",
+      "reason": "wrong date (raw: 'EXP 105,05.2022')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00632.jpg",
+      "expected": "2021-10-21",
+      "got": "",
+      "reason": "no date read (text: '85712:\\n2021,10,21747/(878)6}\\nPEACOCK\\n11301 91131 &2\\nT*+2/1\\nB')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00633.jpg",
+      "expected": "2021-10-07",
+      "got": "",
+      "reason": "no date read (text: '86 0 07 2257 7 31URORA8 ETJRUC OLOU 0.8 N \"RRULOBJZ4 30 \\'OKU')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00634.jpg",
+      "expected": "2022-10-31",
+      "got": "2022-10-19",
+      "reason": "wrong date (raw: '11.19')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00637.jpg",
+      "expected": "2023-12-02",
+      "got": "2023-12-31",
+      "reason": "wrong date (raw: 'OZ/DEC/2023 PRODUCT OFDU')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00642.jpg",
+      "expected": "2020-09-01",
+      "got": "2024-09-30",
+      "reason": "wrong date (raw: 'PE0AI 48 328 72484 #D0/ 9/24 4? #4 #4A0 484 #H2 21 82 ME(841')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00645.jpg",
+      "expected": "2020-08-29",
+      "got": "",
+      "reason": "no date read (text: 'PRETZEL CRACKERS\\nAL\\nLE 270829264 AUG 292020\\n10:48\\nNO\\nGM\\n(PRO')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00646.jpg",
+      "expected": "2021-03-11",
+      "got": "2021-03-14",
+      "reason": "wrong date (raw: '0E DATE:14. DATE: 14. 3.2021 3.2019')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00649.jpg",
+      "expected": "2022-02-07",
+      "got": "",
+      "reason": "no date read (text: \"BBIFA\\n'2000\\nKAKAO SANDVIC KREMALI BISKUVI\\nBBE 2022 02 07\\nPN \")"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00650.jpg",
+      "expected": "2021-10-20",
+      "got": "",
+      "reason": "no date read (text: 'EXP : 2021.40 , 20\\nFRANZZI DALGOM 432441 4F3331 GREEN TEA CR')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00652.jpg",
+      "expected": "2021-09-01",
+      "got": "",
+      "reason": "no date read (text: 'A8412 SAMLIP 4I ANETLRY 30 41H 8WE81*18 4 \"2I5 LU IRIT T3 WI')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00653.jpg",
+      "expected": "2021-05-24",
+      "got": "2024-05-31",
+      "reason": "wrong date (raw: 'USE BY MAY 24 21 N €')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00654.jpg",
+      "expected": "2021-06-01",
+      "got": "",
+      "reason": "no date read (text: 'KRAFT\\n7I91712 29991\\nMNE[Y H RE 0 D [ D\\nHHEDDED VERMOHT TNLE ')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00655.jpg",
+      "expected": "2021-06-05",
+      "got": "",
+      "reason": "no date read (text: '71P1713 G9 9QPL\\nTC MEXICAN STVLE\\nFOUR ESE\\nIMR PDED MONTEREY ')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00658.jpg",
+      "expected": "2021-04-29",
+      "got": "2029-04-30",
+      "reason": "failed format check (read 2029-04-30)"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00662.jpg",
+      "expected": "2021-06-01",
+      "got": "2024-04-30",
+      "reason": "wrong date (raw: 'ITT A71 AZ4 - 24E14N (163 8334EO 344 (E2')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00664.jpg",
+      "expected": "2022-09-29",
+      "got": "",
+      "reason": "no date read (text: 'ETHICAL TEA\\nPARTNERSHIP\\nIMPROVING THE LIVES OF TEA\\nWORKERS A')"
+    },
+    {
+      "part": "2-ocr",
+      "file": "test_00665.jpg",
+      "expected": "2023-12-30",
+      "got": "",
+      "reason": "no date read (text: '30/12 23\\nCASA FONDATA EONE NEL 18\\nCANNELLA\\nSPECIALITA IALIAN')"
+    },
+    {
+      "part": "2-cascade",
+      "file": "test_00470.jpg",
+      "expected": "2022-08-07",
+      "got": "2022-08-31",
+      "reason": "wrong date (raw: '88 2022.08 07 T1XI')"
+    },
+    {
+      "part": "2-vlm",
+      "file": "test_00624.jpg",
+      "expected": "2021-09-25",
+      "got": "2021-03-25",
+      "reason": "wrong date (raw: '2021.01.26 01:33\\n2021.03.25')"
+    },
+    {
+      "part": "2-cascade",
+      "file": "test_00624.jpg",
+      "expected": "2021-09-25",
+      "got": "2021-09-02",
+      "reason": "wrong date (raw: 'SMAR? PACKAGE 8 \"801117\"104603\\' 2021.09.2 NLXL')"
+    },
+    {
+      "part": "2-vlm",
+      "file": "test_00518.jpg",
+      "expected": "2023-07-18",
+      "got": "",
+      "reason": "no date read (text: '2023/07/18\\nL02012')"
+    },
+    {
+      "part": "2-cascade",
+      "file": "test_00634.jpg",
+      "expected": "2022-10-31",
+      "got": "2022-10-19",
+      "reason": "wrong date (raw: '11.19')"
+    },
+    {
+      "part": "2-cascade",
+      "file": "test_00020.jpg",
+      "expected": "2023-06-22",
+      "got": "2023-06-30",
+      "reason": "wrong date (raw: '22,06.2023')"
+    },
+    {
+      "part": "2-vlm",
+      "file": "test_00599.jpg",
+      "expected": "2022-02-10",
+      "got": "",
+      "reason": "no date read (text: '10 02 2022 B1')"
+    },
+    {
+      "part": "2-cascade",
+      "file": "test_00599.jpg",
+      "expected": "2022-02-10",
+      "got": "",
+      "reason": "no date read (text: '0 2 2 02 2 B %\\n9 1 7 8\\n1 3 1 1\\n1\\n1 8\\n0 1 1 10 8\\nEAT')"
+    },
+    {
+      "part": "2-vlm",
+      "file": "test_00450.jpg",
+      "expected": "2021-11-12",
+      "got": "",
+      "reason": "no date read (text: '2021.11.12 19:22')"
+    },
+    {
+      "part": "2-vlm",
+      "file": "test_00111.jpg",
+      "expected": "2022-07-07",
+      "got": "",
+      "reason": "no date read (text: '2022.07.07 1 LOT 016850…')"
+    },
+    {
+      "part": "2-vlm",
+      "file": "test_00160.jpg",
+      "expected": "2021-09-10",
+      "got": "2021-10-09",
+      "reason": "wrong date (raw: '유통기한 2021년 10월 09일까지')"
+    },
+    {
+      "part": "2-vlm",
+      "file": "test_00660.jpg",
+      "expected": "2021-07-02",
+      "got": "",
+      "reason": "no date read (text: '11:37 L20184 2021/07/02')"
+    },
+    {
+      "part": "2-vlm",
+      "file": "test_00133.jpg",
+      "expected": "2021-12-04",
+      "got": "",
+      "reason": "no date read (text: '2021.12.04')"
+    },
+    {
+      "part": "2-vlm",
+      "file": "test_00402.jpg",
+      "expected": "2022-07-19",
+      "got": "",
+      "reason": "no date read (text: '2022.07.19')"
+    },
+    {
+      "part": "2-cascade",
+      "file": "test_00282.jpg",
+      "expected": "2021-05-24",
+      "got": "2024-05-31",
+      "reason": "wrong date (raw: 'C:15138 T:I1.09 2021 05.24')"
+    },
+    {
+      "part": "2-cascade",
+      "file": "test_00190.jpg",
+      "expected": "2023-09-01",
+      "got": "2023-09-30",
+      "reason": "wrong date (raw: '01 09 .2023')"
+    },
+    {
+      "part": "2-vlm",
+      "file": "test_00051.jpg",
+      "expected": "2022-07-20",
+      "got": "",
+      "reason": "no date read (text: '2022.07.20')"
+    },
+    {
+      "part": "2-cascade",
+      "file": "test_00602.jpg",
+      "expected": "2021-05-27",
+      "got": "2021-05-31",
+      "reason": "wrong date (raw: 'TAJSVJE@ALT#MUOTATIBL EXP:2021.05,27 YPIDD')"
+    },
+    {
+      "part": "2-cascade",
+      "file": "test_00625.jpg",
+      "expected": "2022-01-31",
+      "got": "2021-02-01",
+      "reason": "wrong date (raw: 'TE 84KER}15 MG 1G2%EFAEZ 5 %EE UG 48 PLEHIA 72 IRE 10 % EAXP')"
+    },
+    {
+      "part": "2-cascade",
+      "file": "test_00307.jpg",
+      "expected": "2021-04-07",
+      "got": "2021-04-30",
+      "reason": "wrong date (raw: '2021.04.07031')"
+    },
+    {
+      "part": "2-cascade",
+      "file": "test_00542.jpg",
+      "expected": "2021-10-21",
+      "got": "2022-10-02",
+      "reason": "wrong date (raw: 'EUN IFID 3 2 OCT.22.2020 OCT.21.2021 SARAN PERJIN')"
+    },
+    {
+      "part": "2-vlm",
+      "file": "test_00607.jpg",
+      "expected": "2021-09-08",
+      "got": "2021-09-09",
+      "reason": "wrong date (raw: 'BEST BEFORE 09.09.2021')"
+    },
+    {
+      "part": "2-cascade",
+      "file": "test_00607.jpg",
+      "expected": "2021-09-08",
+      "got": "2021-09-09",
+      "reason": "wrong date (raw: 'BEST BEFORE 09.09.2021')"
+    },
+    {
+      "part": "2-cascade",
+      "file": "test_00345.jpg",
+      "expected": "2022-04-08",
+      "got": "2020-10-08",
+      "reason": "wrong date (raw: '85 T BEFORE DATE: 98.04.2022 5201-282.20 0101510 39*18 10T9€')"
+    },
+    {
+      "part": "2-cascade",
+      "file": "test_00549.jpg",
+      "expected": "2022-11-05",
+      "got": "2022-05-31",
+      "reason": "wrong date (raw: 'BP; BP MIV, 05 /22:')"
+    },
+    {
+      "part": "2-vlm",
+      "file": "test_00174.jpg",
+      "expected": "2021-08-23",
+      "got": "",
+      "reason": "no date read (text: '')"
+    },
+    {
+      "part": "2-vlm",
+      "file": "test_00382.jpg",
+      "expected": "2022-03-15",
+      "got": "2022-08-15",
+      "reason": "wrong date (raw: 'EXP : 15/08/2022')"
+    },
+    {
+      "part": "2-cascade",
+      "file": "test_00118.jpg",
+      "expected": "2022-12-21",
+      "got": "2022-12-31",
+      "reason": "wrong date (raw: '2022 . 12.2103 PROSOT')"
+    },
+    {
+      "part": "2-vlm",
+      "file": "test_00376.jpg",
+      "expected": "2022-09-03",
+      "got": "2022-09-10",
+      "reason": "wrong date (raw: '2022.09.10')"
+    },
+    {
+      "part": "2-cascade",
+      "file": "test_00376.jpg",
+      "expected": "2022-09-03",
+      "got": "2022-03-03",
+      "reason": "wrong date (raw: '89418 95211 2022.03.03')"
+    },
+    {
+      "part": "2-vlm",
+      "file": "test_00372.jpg",
+      "expected": "2020-12-10",
+      "got": "",
+      "reason": "no date read (text: '2020.12.10 제조')"
+    },
+    {
+      "part": "2-cascade",
+      "file": "test_00372.jpg",
+      "expected": "2020-12-10",
+      "got": "",
+      "reason": "no date read (text: 'KFC\\nKRC HI3\\nMEKDZ3E 1:34')"
+    },
+    {
+      "part": "2-vlm",
+      "file": "test_00089.jpg",
+      "expected": "2022-02-19",
+      "got": "",
+      "reason": "no date read (text: '2022.02.19')"
+    },
+    {
+      "part": "2-cascade",
+      "file": "test_00556.jpg",
+      "expected": "2021-04-13",
+      "got": "2021-04-30",
+      "reason": "wrong date (raw: '2021.04.43')"
+    },
+    {
+      "part": "2-vlm",
+      "file": "test_00039.jpg",
+      "expected": "2023-01-24",
+      "got": "",
+      "reason": "no date read (text: '2023.01.24 09:06')"
+    },
+    {
+      "part": "2-cascade",
+      "file": "test_00039.jpg",
+      "expected": "2023-01-24",
+      "got": "2023-01-31",
+      "reason": "wrong date (raw: '2023.01 24 09806')"
+    },
+    {
+      "part": "2-vlm",
+      "file": "test_00643.jpg",
+      "expected": "2021-08-13",
+      "got": "2024-08-13",
+      "reason": "wrong date (raw: '13/08/2024')"
+    },
+    {
+      "part": "2-vlm",
+      "file": "test_00018.jpg",
+      "expected": "2021-05-18",
+      "got": "2021-06-18",
+      "reason": "wrong date (raw: 'EXP: 18/06/2021')"
+    },
+    {
+      "part": "2-cascade",
+      "file": "test_00018.jpg",
+      "expected": "2021-05-18",
+      "got": "2021-06-18",
+      "reason": "wrong date (raw: 'EXP: 18/06/2021')"
+    },
+    {
+      "part": "2-cascade",
+      "file": "test_00123.jpg",
+      "expected": "2022-12-19",
+      "got": "2022-12-31",
+      "reason": "wrong date (raw: '2022.12.191')"
     }
   ],
-  "generated_at": "2026-12-07 12:25 UTC"
+  "generated_at": "2026-12-07 13:27 UTC",
+  "part2": {
+    "dataset": "ExpDate Products-Real, evaluation split (Seker & Ahn, ESWA 2022)",
+    "dataset_size": 665,
+    "scorable": 655,
+    "unscorable_no_year": 10,
+    "reference_date": "2021-06-30",
+    "seed": 42,
+    "ocr": {
+      "n": 655,
+      "exact_match": 0.5588,
+      "correct": 366,
+      "passed_format_check": 0.7435,
+      "exact_match_when_check_passed": 0.7515,
+      "correct_by_pass": {
+        "1": 335,
+        "2": 31
+      },
+      "latency_ocr": {
+        "n": 655,
+        "median_ms": 9809.2,
+        "p90_ms": 29177.7
+      },
+      "latency_measured_with_workers": [
+        3
+      ]
+    },
+    "vlm": {
+      "n": 100,
+      "exact_match": 0.81,
+      "correct": 81,
+      "ocr_exact_match_same_subset": 0.61,
+      "calls": 100,
+      "errors": 0,
+      "latency": {
+        "n": 100,
+        "median_ms": 3583.7,
+        "p90_ms": 5498.6
+      },
+      "input_tokens_per_call_mean": 1149.0,
+      "output_tokens_per_call_mean": 266.7,
+      "cost_per_1000_calls_usd": 0.2482
+    },
+    "cascade": {
+      "n": 100,
+      "exact_match": 0.79,
+      "correct": 79,
+      "escalated_to_vlm": 0.22,
+      "vlm_cost_per_1000_images_usd": 0.0595,
+      "latency_total": {
+        "n": 100,
+        "median_ms": 8427.0,
+        "p90_ms": 29870.9
+      }
+    }
+  }
 }

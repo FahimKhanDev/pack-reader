@@ -548,12 +548,14 @@ def readme_table(results: dict) -> str:
     """README results table, rendered only from results.json values."""
     p1, p2, p3 = results.get("part1") or {}, results.get("part2") or {}, results.get("part3") or {}
     o, v, c = p2.get("ocr") or {}, p2.get("vlm") or {}, p2.get("cascade") or {}
+    workers = max(o.get("latency_measured_with_workers") or [1])
+    load_note = f", {workers} OCR processes in parallel" if workers > 1 else ""
     rows = [
         "| Part | Data | Sample | Result |", "|---|---|---|---|",
         f"| 1. Barcode read rate | DEAL KAIST EAN-13 (public) | {p1.get('sample_size', '—')} images | "
         f"{fmt_pct(p1.get('read_rate'))} (median {fmt_ms((p1.get('latency_barcode') or {}).get('median_ms'))}) |",
         f"| 2. Date exact match, OCR only | ExpDate Products-Real test (public) | {o.get('n', '—')} images | "
-        f"{fmt_pct(o.get('exact_match'))} (median {fmt_ms((o.get('latency_ocr') or {}).get('median_ms'))}) |",
+        f"{fmt_pct(o.get('exact_match'))} (median {fmt_ms((o.get('latency_ocr') or {}).get('median_ms'))}{load_note}) |",
         f"| 2. Date exact match, VLM only | same, random subset | {v.get('n', '—')} images | {fmt_pct(v.get('exact_match'))} |",
         f"| 2. Date exact match, OCR → VLM cascade | same subset | {c.get('n', '—')} images | "
         f"{fmt_pct(c.get('exact_match'))}, {fmt_pct(c.get('escalated_to_vlm'))} escalated, "
