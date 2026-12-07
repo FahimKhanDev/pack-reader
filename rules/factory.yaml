@@ -1,0 +1,47 @@
+# Factory line check: is this the right product for the run, with a valid date?
+# Rules are evaluated top to bottom; the first match wins.
+# Allowed facts: barcode_read, barcode_in_expected, product_found, date_read, days_to_expiry, expired
+# Reason placeholders: {barcode} {expected} {expiry_date} {days_to_expiry} {product_name} {date_source}
+
+name: factory
+description: Factory line label check (Pass / Reject / Manual check)
+
+params:
+  # Fallback when no --expected barcode is given on the CLI or in the app.
+  expected_barcodes: []
+
+categories:            # display colours for the demo
+  Pass: green
+  Reject: red
+  Manual check: amber
+
+rules:
+  - id: barcode_unreadable
+    when: {barcode_read: false}
+    category: Manual check
+    reason: "Barcode unreadable"
+
+  - id: no_expected_barcode
+    when: {barcode_in_expected: null}
+    category: Manual check
+    reason: "No expected barcode set for this run (read {barcode})"
+
+  - id: wrong_product
+    when: {barcode_in_expected: false}
+    category: Reject
+    reason: "Wrong product: {barcode} is not {expected}"
+
+  - id: date_unreadable
+    when: {date_read: false}
+    category: Manual check
+    reason: "Date code unreadable"
+
+  - id: expired
+    when: {expired: true}
+    category: Reject
+    reason: "Expired on {expiry_date}"
+
+  - id: pass
+    when: {}
+    category: Pass
+    reason: "Right product ({barcode}), valid until {expiry_date}"

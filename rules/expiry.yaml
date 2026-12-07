@@ -1,0 +1,37 @@
+# Expiry control: how fresh is this package?
+# Rules are evaluated top to bottom; the first match wins.
+# Fallback: if no valid date can be read (by OCR or the vision LLM), the package goes to
+# Manual check rather than being guessed into a category.
+
+name: expiry
+description: Expiry control (Fresh / Expiring soon / Expired)
+
+params:
+  expiring_soon_days: 30
+
+categories:
+  Fresh: green
+  Expiring soon: amber
+  Expired: red
+  Manual check: amber
+
+rules:
+  - id: date_unreadable
+    when: {date_read: false}
+    category: Manual check
+    reason: "Date code unreadable"
+
+  - id: expired
+    when: {days_to_expiry: {lt: 0}}
+    category: Expired
+    reason: "Expired on {expiry_date}"
+
+  - id: expiring_soon
+    when: {days_to_expiry: {lte: $expiring_soon_days}}
+    category: Expiring soon
+    reason: "Expires on {expiry_date}, in {days_to_expiry} days (threshold {expiring_soon_days})"
+
+  - id: fresh
+    when: {}
+    category: Fresh
+    reason: "Fresh: expires on {expiry_date}, in {days_to_expiry} days"
