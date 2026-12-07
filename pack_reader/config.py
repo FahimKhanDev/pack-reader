@@ -89,7 +89,8 @@ DATE_YEARS_AHEAD = 6          # ... to this year + 6
 
 # --- Vision LLM ------------------------------------------------------------------------------
 VLM_PROVIDER = os.getenv("PACK_READER_VLM_PROVIDER", "openai").strip().lower()
-VLM_MODEL = os.getenv("PACK_READER_VLM_MODEL", "").strip()
+# gpt-6-luna: OpenAI's lowest-cost model with image input + structured outputs (checked Dec 2026).
+VLM_MODEL = os.getenv("PACK_READER_VLM_MODEL", "").strip() or "gpt-6-luna"
 VLM_MAX_SIDE = 1024
 VLM_TIMEOUT_S = 60.0
 # USD per 1M tokens. Not hard-coded: unset means cost is reported as unknown (None).
