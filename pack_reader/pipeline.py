@@ -119,7 +119,7 @@ class Inspector:
 
         # 2. Product lookup (+ VLM guess if Open Food Facts doesn't know it)
         product: Product | None = None
-        if bc.found and bc.text:
+        if bc.found and bc.text and bc.text.isdigit():  # only product codes go to Open Food Facts
             with timer.stage("lookup"):
                 product = self.lookup.lookup(bc.text)
             if product.status == "not_found" and vlm_mode != "off":
