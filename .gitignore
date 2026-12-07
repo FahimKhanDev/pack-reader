@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Local caches and data
+*.sqlite
+*.sqlite3
+.cache/
+eval/datasets/
+eval/runs/
+data/photos/*
+!data/photos/.gitkeep
+
+# Gradio
+.gradio/
+flagged/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/settings.local.json
+
+# Logs
+*.log
