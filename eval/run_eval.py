@@ -234,8 +234,26 @@ def _ocr_one(path: str, today_iso: str) -> dict:
     return _date_record(res, (time.perf_counter() - t0) * 1000)
 
 
+def _run_vlm(vlm_set: list[tuple[str, date]], ds: Path, today: date, fresh: bool, out: dict[str, dict]) -> None:
+    from pack_reader.vlm import VisionLLM
+
+    llm = VisionLLM()
+    cache = JsonlCache(RUNS_DIR / f"part2_vlm_{config.VLM_MODEL}.jsonl", fresh)
+    for i, (name, _) in enumerate(vlm_set, 1):
+        rec = cache.get(name)
+        if rec is None:
+            img = preprocess.load_image(ds / "images" / name)
+            res, call = llm.read_date([img], today)
+            rec = cache.put(name, {**_date_record(res, call.latency_ms), "error": call.error,
+                                   "input_tokens": call.input_tokens, "output_tokens": call.output_tokens,
+                                   "cost_usd": call.cost_usd})
+        out[name] = rec
+        if i % 10 == 0:
+            log.info("Part 2 VLM: %d/%d", i, len(vlm_set))
+
+
 def part2(cfg: dict, seed: int, use_vlm: bool, fresh: bool, limit: int | None,
-          workers: int = 1) -> tuple[dict, list[dict]]:
+          workers: int = 1, threads: int = 4) -> tuple[dict, list[dict]]:
     pcfg = cfg["part2"]
     ds = ROOT / pcfg["dataset_dir"]
     if not (ds / "annotations.json").exists():
@@ -254,6 +272,15 @@ def part2(cfg: dict, seed: int, use_vlm: bool, fresh: bool, limit: int | None,
     log.info("Part 2: %d scorable (%d unscorable), OCR on %d, VLM on %d",
              len(scorable), len(unscorable), len(ocr_set), len(vlm_set))
 
+    # --- VLM on the subset, in a background thread (network-bound) while OCR uses the CPU
+    import threading
+
+    vlm: dict[str, dict] = {}
+    vlm_thread = None
+    if vlm_set:
+        vlm_thread = threading.Thread(target=_run_vlm, args=(vlm_set, ds, today, fresh, vlm), daemon=True)
+        vlm_thread.start()
+
     # --- OCR on the whole (sampled) set
     ocr_cache = JsonlCache(RUNS_DIR / "part2_ocr.jsonl", fresh)
     todo = [name for name, _ in ocr_set if ocr_cache.get(name) is None]
@@ -261,7 +288,6 @@ def part2(cfg: dict, seed: int, use_vlm: bool, fresh: bool, limit: int | None,
     if workers > 1 and todo:
         from concurrent.futures import ProcessPoolExecutor, as_completed
 
-        threads = max(1, (os.cpu_count() or 4) // workers)
         with ProcessPoolExecutor(workers, initializer=_init_ocr_worker, initargs=(threads,)) as pool:
             futures = {pool.submit(_ocr_one, str(ds / "images" / n), today.isoformat()): n for n in todo}
             for i, fut in enumerate(as_completed(futures), 1):
@@ -276,24 +302,11 @@ def part2(cfg: dict, seed: int, use_vlm: bool, fresh: bool, limit: int | None,
                 log.info("Part 2 OCR: %d/%d", i, len(todo))
     ocr: dict[str, dict] = {name: ocr_cache.get(name) for name, _ in ocr_set}  # type: ignore[misc]
 
-    # --- VLM on the subset
-    vlm: dict[str, dict] = {}
-    if vlm_set:
-        from pack_reader.vlm import VisionLLM
-
-        llm = VisionLLM()
-        vlm_cache = JsonlCache(RUNS_DIR / f"part2_vlm_{config.VLM_MODEL}.jsonl", fresh)
-        for i, (name, _) in enumerate(vlm_set, 1):
-            rec = vlm_cache.get(name)
-            if rec is None:
-                img = preprocess.load_image(ds / "images" / name)
-                res, call = llm.read_date([img], today)
-                rec = vlm_cache.put(name, {**_date_record(res, call.latency_ms), "error": call.error,
-                                           "input_tokens": call.input_tokens, "output_tokens": call.output_tokens,
-                                           "cost_usd": call.cost_usd})
-            vlm[name] = rec
-            if i % 10 == 0:
-                log.info("Part 2 VLM: %d/%d", i, len(vlm_set))
+    if vlm_thread is not None:
+        vlm_thread.join()
+        if len(vlm) < len(vlm_set):
+            log.warning("VLM finished %d of %d images", len(vlm), len(vlm_set))
+            vlm_set = [x for x in vlm_set if x[0] in vlm]
 
     def is_correct(rec: dict | None, name: str) -> bool:
         return bool(rec and rec.get("date") == truth[name].isoformat())
@@ -587,6 +600,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--limit", type=int, help="debug: cap images per part (results not for reporting)")
     parser.add_argument("--workers", type=int, default=1,
                         help="parallel OCR processes for part 2 (latency is then measured under load)")
+    parser.add_argument("--threads-per-worker", type=int, default=4, help="torch threads per OCR worker")
     parser.add_argument("--update-readme", action="store_true", help="refresh the README table from results.json")
     parser.add_argument("--readme-only", action="store_true", help="only re-render README/results.md from results.json")
     args = parser.parse_args(argv)
@@ -614,7 +628,8 @@ def main(argv: list[str] | None = None) -> int:
         results["part1"], f1 = part1(cfg, seed, args.limit)
         failures += f1
     if 2 in args.parts:
-        results["part2"], f2 = part2(cfg, seed, use_vlm, args.fresh, args.limit, args.workers)
+        results["part2"], f2 = part2(cfg, seed, use_vlm, args.fresh, args.limit, args.workers,
+                                     args.threads_per_worker)
         failures += f2
     if 3 in args.parts:
         results["part3"], f3 = part3(cfg, use_vlm)

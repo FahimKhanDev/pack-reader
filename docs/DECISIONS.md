@@ -93,8 +93,15 @@ Choices made while building, with the reason. Newest at the bottom of each secti
   2021-06-30. Without this every date before 2024 would fail the check and be escalated.
 - **Cascade on the VLM subset.** The VLM runs on a fixed-seed random subset (100) for cost; VLM-only,
   cascade and OCR-on-the-same-subset numbers are all reported on that subset so they are comparable.
-- **Parallel OCR for part 2.** EasyOCR detection takes ~6–8 s per 1,455 px image on this CPU, so the
-  655-image run uses 4 worker processes. Latency in part 2 is therefore measured under load and is
-  labelled as such; part 3 runs single-process.
+- **OCR resolution (speed).** Profiling on an ExpDate image (14 torch threads): EasyOCR detection
+  7.5 s at 1,455 px, 7.0 s at 1,280 px, 4.2 s at 1,024 px; recognition ~1.5 s. Pass 1 therefore runs
+  on a 1,024 px copy (the brief allows a resized copy) and pass 2, the retry, keeps up to 1,600 px so
+  small print gets more pixels when it matters. Chosen on speed alone, before any part 2 accuracy
+  numbers existed.
+- **Parallel OCR for part 2.** Detection scales poorly with threads (16 s with 4 threads vs 7.5 s with
+  14), so several processes with few threads each give more throughput. The 655-image run uses 3
+  workers × 4 threads; a first attempt with 4 × 5 oversubscribed the 14 physical cores and was
+  stopped. Latency in part 2 is therefore measured under load and labelled as such; part 3 runs
+  single-process. The VLM subset runs in a thread at the same time (network-bound).
 - Per-image results are cached in `eval/runs/` so an interrupted run resumes and VLM calls are not
   paid twice.

@@ -102,7 +102,7 @@ def date_pass2_variants(img: np.ndarray) -> list[tuple[str, np.ndarray, float]]:
     Returns (name, image, scale) where scale maps original coordinates to variant coordinates.
     """
     gray = to_gray(img)
-    gray, down = resize_long_side(gray, config.OCR_MAX_SIDE)
+    gray, down = resize_long_side(gray, config.OCR_PASS2_MAX_SIDE)
     gray, up = upscale_to_min_side(gray, config.OCR_PASS2_MIN_SIDE)
     scale = down * up
     enhanced = clahe(gray)

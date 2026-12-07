@@ -77,8 +77,11 @@ RETAIL_FORMATS = ("EAN13", "EAN8", "UPCA", "UPCE")
 
 # --- OCR / dates ---------------------------------------------------------------------------
 OCR_LANGS = ["en"]
-OCR_MAX_SIDE = 1600           # pass 1 resizes the long side down to this
-OCR_PASS2_MIN_SIDE = 1200     # pass 2 upscales small images to at least this long side
+# EasyOCR text detection dominates CPU time (measured ~4 s at 1024 px vs ~7.5 s at 1455 px), so
+# the fast pass 1 runs on a 1024 px copy and the retry pass 2 uses more pixels for small print.
+OCR_MAX_SIDE = 1024           # pass 1 resizes the long side down to this
+OCR_PASS2_MAX_SIDE = 1600     # pass 2 resizes the long side down to this ...
+OCR_PASS2_MIN_SIDE = 1200     # ... and upscales small images to at least this
 CLAHE_CLIP = 2.0
 CLAHE_TILE = (8, 8)
 ADAPTIVE_BLOCK = 31           # adaptive threshold neighbourhood (odd)
